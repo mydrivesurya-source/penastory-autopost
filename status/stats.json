@@ -1,28 +1,28 @@
 {
- "at": "2026-12-01T16:13:07.567059Z",
+ "at": "2026-12-02T16:14:40.902636Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 458,
-  "media_count": 280,
+  "media_count": 281,
   "id": "29212945964981930"
  },
  "posts": [
   {
-   "id": "18005462219806442",
-   "caption": "🔐 99% of people can’t crack this 1983 code. Can you?\n\nMadras Port, 1983. 🌧️\nA st",
+   "id": "18179756746455544",
+   "caption": "Every year, her chalk got a little shorter… and her students a little taller. ✏️",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "timestamp": "2026-11-28T09:35:08+0000",
-   "permalink": "https://www.instagram.com/reel/DgR8jytToDP/",
-   "like_count": 5,
+   "timestamp": "2026-12-01T19:26:59+0000",
+   "permalink": "https://www.instagram.com/reel/DgauYpvSyik/",
+   "like_count": 14,
    "comments_count": 0,
    "insights": {
-    "views": 104,
-    "reach": 82,
+    "views": 246,
+    "reach": 184,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 4904
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 8629
    },
    "spec": "",
    "rates": {
@@ -30,7 +30,32 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 3.5
+   "virality": 9.5
+  },
+  {
+   "id": "18005462219806442",
+   "caption": "🔐 99% of people can’t crack this 1983 code. Can you?\n\nMadras Port, 1983. 🌧️\nA st",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-28T09:35:08+0000",
+   "permalink": "https://www.instagram.com/reel/DgR8jytToDP/",
+   "like_count": 6,
+   "comments_count": 0,
+   "insights": {
+    "views": 114,
+    "reach": 87,
+    "saved": 0,
+    "shares": 6,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 6357
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 6.9,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 22.1
   },
   {
    "id": "17897196696432824",
@@ -42,8 +67,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 165,
-    "reach": 94,
+    "views": 169,
+    "reach": 97,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -68,16 +93,16 @@
    "like_count": 12,
    "comments_count": 7,
    "insights": {
-    "views": 260,
-    "reach": 182,
+    "views": 263,
+    "reach": 184,
     "saved": 0,
     "shares": 24,
     "total_interactions": 43,
-    "ig_reels_avg_watch_time": 7602
+    "ig_reels_avg_watch_time": 7623
    },
    "spec": "",
    "rates": {
-    "share_rate": 13.19,
+    "share_rate": 13.04,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -90,15 +115,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-11-26T15:40:01+0000",
    "permalink": "https://www.instagram.com/reel/DgNcUIdgUlq/",
-   "like_count": 34,
+   "like_count": 35,
    "comments_count": 2,
    "insights": {
-    "views": 973,
-    "reach": 548,
+    "views": 980,
+    "reach": 556,
     "saved": 0,
     "shares": 2,
-    "total_interactions": 38,
-    "ig_reels_avg_watch_time": 6296
+    "total_interactions": 39,
+    "ig_reels_avg_watch_time": 6301
    },
    "spec": "",
    "rates": {
@@ -106,7 +131,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 35.7
+   "virality": 36.3
   },
   {
    "id": "17970897414209562",
@@ -118,8 +143,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 36,
-    "reach": 22,
+    "views": 37,
+    "reach": 23,
     "saved": 0,
     "shares": 1,
     "total_interactions": 3,
@@ -128,7 +153,7 @@
    },
    "spec": "2026-11-24-1930-story-chai-5am.json",
    "rates": {
-    "share_rate": 4.55,
+    "share_rate": 4.35,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -144,12 +169,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 22,
-    "reach": 17,
+    "views": 23,
+    "reach": 18,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5045
+    "ig_reels_avg_watch_time": 6189
    },
    "spec": "2026-11-24-1800-reel-margin-notes.json",
    "rates": {
@@ -169,8 +194,8 @@
    "like_count": 1,
    "comments_count": 0,
    "insights": {
-    "views": 44,
-    "reach": 20,
+    "views": 46,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
@@ -183,7 +208,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 0.9
+   "virality": 1.0
   },
   {
    "id": "18217030300368937",
@@ -195,8 +220,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 40,
-    "reach": 19,
+    "views": 43,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -247,12 +272,12 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 19,
-    "reach": 17,
+    "views": 20,
+    "reach": 18,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6429
+    "ig_reels_avg_watch_time": 6190
    },
    "spec": "2026-11-23-1800-reel-power-cut.json",
    "rates": {
@@ -272,8 +297,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 48,
-    "reach": 13,
+    "views": 49,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -350,12 +375,12 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 108,
-    "reach": 95,
+    "views": 110,
+    "reach": 97,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 2892
+    "ig_reels_avg_watch_time": 2884
    },
    "spec": "2026-11-22-1800-reel-letter-next-year.json",
    "rates": {
@@ -375,8 +400,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 41,
-    "reach": 16,
+    "views": 42,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -401,8 +426,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 36,
-    "reach": 18,
+    "views": 37,
+    "reach": 19,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -453,12 +478,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 127,
-    "reach": 111,
+    "views": 128,
+    "reach": 112,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3012
+    "ig_reels_avg_watch_time": 3016
    },
    "spec": "2026-11-21-1800-reel-window-seat.json",
    "rates": {
@@ -478,8 +503,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 60,
-    "reach": 23,
+    "views": 61,
+    "reach": 24,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -556,12 +581,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 102,
-    "reach": 90,
+    "views": 103,
+    "reach": 91,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 2400
+    "ig_reels_avg_watch_time": 2396
    },
    "spec": "2026-11-20-1800-reel-last-customer.json",
    "rates": {
@@ -581,8 +606,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 35,
-    "reach": 16,
+    "views": 37,
+    "reach": 18,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -659,17 +684,17 @@
    "like_count": 11,
    "comments_count": 0,
    "insights": {
-    "views": 147,
-    "reach": 129,
+    "views": 148,
+    "reach": 130,
     "saved": 1,
     "shares": 0,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 2954
+    "ig_reels_avg_watch_time": 2945
    },
    "spec": "",
    "rates": {
     "share_rate": 0.0,
-    "save_rate": 0.78,
+    "save_rate": 0.77,
     "follow_rate": 0.0
    },
    "virality": 9.0
@@ -684,20 +709,20 @@
    "like_count": 15,
    "comments_count": 3,
    "insights": {
-    "views": 295,
-    "reach": 215,
+    "views": 296,
+    "reach": 216,
     "saved": 1,
     "shares": 0,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 6692
+    "ig_reels_avg_watch_time": 6671
    },
    "spec": "",
    "rates": {
     "share_rate": 0.0,
-    "save_rate": 0.47,
+    "save_rate": 0.46,
     "follow_rate": 0.0
    },
-   "virality": 16.9
+   "virality": 17.0
   },
   {
    "id": "17978064234169007",
@@ -709,12 +734,12 @@
    "like_count": 18,
    "comments_count": 0,
    "insights": {
-    "views": 152,
-    "reach": 142,
+    "views": 153,
+    "reach": 143,
     "saved": 0,
     "shares": 1,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 6602
+    "ig_reels_avg_watch_time": 6773
    },
    "spec": "",
    "rates": {
@@ -734,12 +759,12 @@
    "like_count": 6,
    "comments_count": 0,
    "insights": {
-    "views": 329,
-    "reach": 247,
+    "views": 330,
+    "reach": 248,
     "saved": 0,
     "shares": 1,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 4304
+    "ig_reels_avg_watch_time": 4296
    },
    "spec": "",
    "rates": {
@@ -759,12 +784,12 @@
    "like_count": 40,
    "comments_count": 11,
    "insights": {
-    "views": 392,
-    "reach": 284,
+    "views": 393,
+    "reach": 285,
     "saved": 0,
     "shares": 1,
     "total_interactions": 53,
-    "ig_reels_avg_watch_time": 8550
+    "ig_reels_avg_watch_time": 8526
    },
    "spec": "",
    "rates": {
@@ -784,12 +809,12 @@
    "like_count": 14,
    "comments_count": 4,
    "insights": {
-    "views": 732,
-    "reach": 591,
+    "views": 733,
+    "reach": 592,
     "saved": 1,
     "shares": 1,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 4995
+    "ig_reels_avg_watch_time": 4998
    },
    "spec": "",
    "rates": {
@@ -809,12 +834,12 @@
    "like_count": 123,
    "comments_count": 0,
    "insights": {
-    "views": 930,
-    "reach": 772,
+    "views": 931,
+    "reach": 773,
     "saved": 14,
     "shares": 4,
     "total_interactions": 145,
-    "ig_reels_avg_watch_time": 11824
+    "ig_reels_avg_watch_time": 11811
    },
    "spec": "",
    "rates": {
@@ -834,16 +859,16 @@
    "like_count": 12,
    "comments_count": 1,
    "insights": {
-    "views": 373,
-    "reach": 228,
+    "views": 374,
+    "reach": 229,
     "saved": 0,
     "shares": 2,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 6542
+    "ig_reels_avg_watch_time": 6521
    },
    "spec": "",
    "rates": {
-    "share_rate": 0.88,
+    "share_rate": 0.87,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -999,31 +1024,6 @@
     "follow_rate": 0.0
    },
    "virality": 33.4
-  },
-  {
-   "id": "17909145669574238",
-   "caption": "Eight clues !!! What’s the catch? Check out the book now. Download the app to re",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-10-23T19:34:02+0000",
-   "permalink": "https://www.instagram.com/reel/De2UW5TSCQq/",
-   "like_count": 10,
-   "comments_count": 4,
-   "insights": {
-    "views": 201,
-    "reach": 170,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 15,
-    "ig_reels_avg_watch_time": 3443
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.59,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 16.0
   }
  ]
 }
