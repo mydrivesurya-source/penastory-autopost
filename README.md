@@ -99,3 +99,5 @@ A story ends on a book only where the theme genuinely matches. Never claim a boo
   the old dates. Specs written after this must start on 14 Dec. Known, not yet fixed: publish.yml "Save stats / leftovers" fails on push runs when
   control/stats-now.txt is the last file in control/ (`git add -A status control` on a deleted dir; the failure emails of 20-24 Nov).
   Publishing is never affected. Fix: `git add -A status; git add -A control 2>/dev/null || true`.
+- **3 Dec (later)** — PAUSED again before anything posted: Surya decided to post himself and wants reels made only. The 60 re-dated queue items moved to
+  hold/paused-2026-12-03 (nothing in hold/ is ever published). queue/ is empty; do not write specs, they would build into queue/ and post.
