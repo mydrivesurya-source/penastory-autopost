@@ -1,28 +1,28 @@
 {
- "at": "2026-12-02T16:14:40.902636Z",
+ "at": "2026-12-03T16:18:24.951474Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 458,
-  "media_count": 281,
+  "media_count": 282,
   "id": "29212945964981930"
  },
  "posts": [
   {
-   "id": "18179756746455544",
-   "caption": "Every year, her chalk got a little shorter… and her students a little taller. ✏️",
+   "id": "18121527329105739",
+   "caption": "9:47 PM. Two minutes of energy left? Spend them on a story.\n\n2Min Stories by Sur",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "timestamp": "2026-12-01T19:26:59+0000",
-   "permalink": "https://www.instagram.com/reel/DgauYpvSyik/",
-   "like_count": 14,
+   "timestamp": "2026-12-03T02:32:23+0000",
+   "permalink": "https://www.instagram.com/reel/DgeEETvKxCc/",
+   "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 246,
-    "reach": 184,
+    "views": 67,
+    "reach": 54,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 14,
-    "ig_reels_avg_watch_time": 8629
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 3646
    },
    "spec": "",
    "rates": {
@@ -30,7 +30,32 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 9.5
+   "virality": 2.2
+  },
+  {
+   "id": "18179756746455544",
+   "caption": "Every year, her chalk got a little shorter… and her students a little taller. ✏️",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-01T19:26:59+0000",
+   "permalink": "https://www.instagram.com/reel/DgauYpvSyik/",
+   "like_count": 17,
+   "comments_count": 0,
+   "insights": {
+    "views": 275,
+    "reach": 202,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 17,
+    "ig_reels_avg_watch_time": 8424
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 11.2
   },
   {
    "id": "18005462219806442",
@@ -42,20 +67,20 @@
    "like_count": 6,
    "comments_count": 0,
    "insights": {
-    "views": 114,
-    "reach": 87,
+    "views": 119,
+    "reach": 89,
     "saved": 0,
     "shares": 6,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 6357
+    "ig_reels_avg_watch_time": 6653
    },
    "spec": "",
    "rates": {
-    "share_rate": 6.9,
+    "share_rate": 6.74,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 22.1
+   "virality": 22.2
   },
   {
    "id": "17897196696432824",
@@ -67,8 +92,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 169,
-    "reach": 97,
+    "views": 170,
+    "reach": 98,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -93,20 +118,20 @@
    "like_count": 12,
    "comments_count": 7,
    "insights": {
-    "views": 263,
-    "reach": 184,
+    "views": 266,
+    "reach": 187,
     "saved": 0,
     "shares": 24,
     "total_interactions": 43,
-    "ig_reels_avg_watch_time": 7623
+    "ig_reels_avg_watch_time": 7593
    },
    "spec": "",
    "rates": {
-    "share_rate": 13.04,
+    "share_rate": 12.83,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 91.1
+   "virality": 91.2
   },
   {
    "id": "17914311570563623",
@@ -118,12 +143,12 @@
    "like_count": 35,
    "comments_count": 2,
    "insights": {
-    "views": 980,
-    "reach": 556,
+    "views": 987,
+    "reach": 561,
     "saved": 0,
     "shares": 2,
     "total_interactions": 39,
-    "ig_reels_avg_watch_time": 6301
+    "ig_reels_avg_watch_time": 6331
    },
    "spec": "",
    "rates": {
@@ -131,7 +156,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 36.3
+   "virality": 36.4
   },
   {
    "id": "17970897414209562",
@@ -194,8 +219,8 @@
    "like_count": 1,
    "comments_count": 0,
    "insights": {
-    "views": 46,
-    "reach": 21,
+    "views": 47,
+    "reach": 22,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
@@ -220,8 +245,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 43,
-    "reach": 21,
+    "views": 47,
+    "reach": 22,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -234,7 +259,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 1.4
+   "virality": 1.5
   },
   {
    "id": "18156029344497799",
@@ -297,8 +322,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 49,
-    "reach": 14,
+    "views": 50,
+    "reach": 15,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -400,8 +425,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 42,
-    "reach": 17,
+    "views": 44,
+    "reach": 18,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -452,8 +477,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 46,
-    "reach": 18,
+    "views": 47,
+    "reach": 19,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -606,7 +631,7 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 37,
+    "views": 39,
     "reach": 18,
     "saved": 0,
     "shares": 0,
@@ -709,12 +734,12 @@
    "like_count": 15,
    "comments_count": 3,
    "insights": {
-    "views": 296,
-    "reach": 216,
+    "views": 297,
+    "reach": 217,
     "saved": 1,
     "shares": 0,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 6671
+    "ig_reels_avg_watch_time": 6649
    },
    "spec": "",
    "rates": {
@@ -834,12 +859,12 @@
    "like_count": 123,
    "comments_count": 0,
    "insights": {
-    "views": 931,
-    "reach": 773,
+    "views": 933,
+    "reach": 775,
     "saved": 14,
     "shares": 4,
     "total_interactions": 145,
-    "ig_reels_avg_watch_time": 11811
+    "ig_reels_avg_watch_time": 11801
    },
    "spec": "",
    "rates": {
@@ -998,32 +1023,6 @@
     "follow_rate": 0.0
    },
    "virality": 20.1
-  },
-  {
-   "id": "18148974529566417",
-   "caption": "📚✨ COMING SOON ON PEN A STORY! 🎉\n\nSome of life’s most important lessons are neve",
-   "media_type": "IMAGE",
-   "media_product_type": "FEED",
-   "timestamp": "2026-10-30T11:34:58+0000",
-   "permalink": "https://www.instagram.com/p/DfHeiz3AWOW/",
-   "like_count": 23,
-   "comments_count": 8,
-   "insights": {
-    "views": 385,
-    "reach": 228,
-    "saved": 0,
-    "shares": 2,
-    "total_interactions": 33,
-    "follows": 0,
-    "profile_visits": 1
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.88,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 33.4
   }
  ]
 }
