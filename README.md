@@ -93,3 +93,8 @@ A story ends on a book only where the theme genuinely matches. Never claim a boo
   reach 11-13 vs 89-109 for 20-22 Nov reels, though watch time is longer (5.4-8.7 s vs 2.4-3.0 s): distribution, not retention, fell.
   Serial eps 3-5 flat at 1.3; Tenali nostalgia last (0.8). Followers 460 -> 458. Restart plan unchanged; on resume, add the "send this to" share line
   that the chai-5am post carried to every caption, and re-date the held serial.
+- **3 Dec** — RESUMED on Surya's word (he only meant Meta ads to be paused, not autopost). The 60 held posts (25 Nov - 4 Dec) were copied into
+  queue/ shifted +9 days, same order and slots, so posting restarts 4 Dec 10:30 IST and the queue runs to 13 Dec 21:30 IST
+  (files named `<new date>-<slot>-<slug>--was-<old MMDD>.json`). Originals stay in hold/paused-2026-11-25 so build.py never rebuilds them under
+  the old dates. Specs written after this must start on 14 Dec. Also fixed publish.yml "Save stats / leftovers" (git add on a deleted control/ dir
+  failed every push run 20-24 Nov; publishing itself was never affected).
