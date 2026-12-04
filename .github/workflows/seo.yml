@@ -1,0 +1,33 @@
+name: SEO publish (penastory.com + LinkedIn)
+on:
+  push:
+    paths: ["seo/posts/**", "seo/fixes/**", "seo/linkedin/**", "seo/publish.py"]
+  schedule:
+    - cron: "40 9 * * *"   # 15:10 IST backup run (retries anything still waiting)
+  workflow_dispatch:
+concurrency: {group: pas-seo, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 20}
+      - run: git config user.name "pas-bot" && git config user.email "bot@users.noreply.github.com"
+      - run: pip install -q markdown
+      - name: Publish
+        run: python seo/publish.py
+        env:
+          WP_URL: ${{ vars.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
+          LINKEDIN_VERSION: ${{ vars.LINKEDIN_VERSION }}
+      - name: Save log
+        if: always()
+        run: |
+          git add -A seo/published.jsonl status/seo.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "SEO log"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; sleep 5; done
