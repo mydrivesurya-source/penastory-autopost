@@ -11,4 +11,3 @@ One dated line per run: date time IST | slot | what was done | files
   - /shop/, /shop-now/, /sitemap-page/ list product pages (expected for a shop, but app-only titles there should say "Read in the app").
   - ~75 cycling duplicates (-2 to -5 slugs) link only to /product/the-indian-cyclist/ (paperback is allowed) but have 0 app links.
   - /hanuman-chalisa/ page: SEO title is "Hanuman_Chalisa_landing_page", "BUY NOW-LIMITED COPIES" button, many typos, and an unattributed reader quote. Not optimised on purpose; needs a content fix or noindex before it gets traffic.
-  - Note: site has no homepage <title>/meta in the fetched HTML (/ returned no title tag); worth a check in Rank Math.
