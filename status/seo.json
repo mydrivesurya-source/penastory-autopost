@@ -1,0 +1,8 @@
+{
+ "checked_at": "2026-12-05T14:45:27+05:30",
+ "waiting": [
+  "seo/posts/2026-12-05-ramayana-for-kids-in-english.md: add WP_USER and WP_APP_PASSWORD secrets",
+  "seo/fixes/2026-12-05-best-online-reading-app-india.json: add WP_USER and WP_APP_PASSWORD secrets",
+  "seo/fixes/2026-12-05-short-story-app-india.json: add WP_USER and WP_APP_PASSWORD secrets"
+ ]
+}
