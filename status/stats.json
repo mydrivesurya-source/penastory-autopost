@@ -1,12 +1,37 @@
 {
- "at": "2026-12-05T16:11:38.712074Z",
+ "at": "2026-12-06T16:14:03.700491Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 457,
-  "media_count": 282,
+  "media_count": 283,
   "id": "29212945964981930"
  },
  "posts": [
+  {
+   "id": "17898244407432270",
+   "caption": "Neural Intelligence in IT & HR” trailer\n\nEmails. CVs. Reports. News. 📄\n\nIn 2025 ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-06T04:25:05+0000",
+   "permalink": "https://www.instagram.com/reel/Dgl_c1WTbQh/",
+   "like_count": 5,
+   "comments_count": 0,
+   "insights": {
+    "views": 197,
+    "reach": 143,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 3374
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.7,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 7.5
+  },
   {
    "id": "18121527329105739",
    "caption": "9:47 PM. Two minutes of energy left? Spend them on a story.\n\n2Min Stories by Sur",
@@ -17,12 +42,12 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 85,
-    "reach": 65,
+    "views": 86,
+    "reach": 66,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3489
+    "ig_reels_avg_watch_time": 3515
    },
    "spec": "",
    "rates": {
@@ -39,15 +64,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-01T19:26:59+0000",
    "permalink": "https://www.instagram.com/reel/DgauYpvSyik/",
-   "like_count": 19,
+   "like_count": 20,
    "comments_count": 0,
    "insights": {
-    "views": 292,
-    "reach": 213,
+    "views": 303,
+    "reach": 222,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 19,
-    "ig_reels_avg_watch_time": 11145
+    "total_interactions": 20,
+    "ig_reels_avg_watch_time": 10960
    },
    "spec": "",
    "rates": {
@@ -55,7 +80,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 12.4
+   "virality": 13.0
   },
   {
    "id": "18005462219806442",
@@ -68,7 +93,7 @@
    "comments_count": 0,
    "insights": {
     "views": 124,
-    "reach": 93,
+    "reach": 94,
     "saved": 0,
     "shares": 6,
     "total_interactions": 13,
@@ -76,7 +101,7 @@
    },
    "spec": "",
    "rates": {
-    "share_rate": 6.45,
+    "share_rate": 6.38,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -89,14 +114,14 @@
    "media_product_type": "FEED",
    "timestamp": "2026-11-28T04:53:28+0000",
    "permalink": "https://www.instagram.com/p/DgRcJvpt815/",
-   "like_count": 3,
+   "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 175,
-    "reach": 102,
+    "views": 186,
+    "reach": 106,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 3,
+    "total_interactions": 4,
     "follows": 0,
     "profile_visits": 0
    },
@@ -106,7 +131,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 3.2
+   "virality": 3.9
   },
   {
    "id": "18091173632295053",
@@ -118,16 +143,16 @@
    "like_count": 12,
    "comments_count": 7,
    "insights": {
-    "views": 271,
-    "reach": 192,
+    "views": 275,
+    "reach": 197,
     "saved": 0,
     "shares": 24,
     "total_interactions": 43,
-    "ig_reels_avg_watch_time": 7450
+    "ig_reels_avg_watch_time": 7373
    },
    "spec": "",
    "rates": {
-    "share_rate": 12.5,
+    "share_rate": 12.18,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -143,12 +168,12 @@
    "like_count": 36,
    "comments_count": 2,
    "insights": {
-    "views": 996,
-    "reach": 568,
+    "views": 997,
+    "reach": 569,
     "saved": 0,
     "shares": 2,
     "total_interactions": 40,
-    "ig_reels_avg_watch_time": 6389
+    "ig_reels_avg_watch_time": 6382
    },
    "spec": "",
    "rates": {
@@ -168,7 +193,7 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 37,
+    "views": 38,
     "reach": 23,
     "saved": 0,
     "shares": 1,
@@ -194,12 +219,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 24,
-    "reach": 19,
+    "views": 26,
+    "reach": 20,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5939
+    "ig_reels_avg_watch_time": 5926
    },
    "spec": "2026-11-24-1800-reel-margin-notes.json",
    "rates": {
@@ -207,7 +232,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 1.2
+   "virality": 1.3
   },
   {
    "id": "18115895914887046",
@@ -245,8 +270,8 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 47,
-    "reach": 23,
+    "views": 49,
+    "reach": 24,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -271,8 +296,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 61,
-    "reach": 24,
+    "views": 65,
+    "reach": 26,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -322,8 +347,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 53,
-    "reach": 16,
+    "views": 54,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -349,7 +374,7 @@
    "comments_count": 0,
    "insights": {
     "views": 50,
-    "reach": 20,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -809,12 +834,12 @@
    "like_count": 40,
    "comments_count": 11,
    "insights": {
-    "views": 393,
+    "views": 394,
     "reach": 285,
     "saved": 0,
     "shares": 1,
     "total_interactions": 53,
-    "ig_reels_avg_watch_time": 8526
+    "ig_reels_avg_watch_time": 8681
    },
    "spec": "",
    "rates": {
@@ -859,16 +884,16 @@
    "like_count": 123,
    "comments_count": 0,
    "insights": {
-    "views": 934,
-    "reach": 776,
+    "views": 935,
+    "reach": 778,
     "saved": 14,
     "shares": 4,
     "total_interactions": 145,
-    "ig_reels_avg_watch_time": 11797
+    "ig_reels_avg_watch_time": 11795
    },
    "spec": "",
    "rates": {
-    "share_rate": 0.52,
+    "share_rate": 0.51,
     "save_rate": 1.8,
     "follow_rate": 0.0
    },
@@ -998,31 +1023,6 @@
     "follow_rate": 0.0
    },
    "virality": 13.9
-  },
-  {
-   "id": "18201696220378629",
-   "caption": "Not every lesson is written in a textbook. 📖\n\nSome are taught by a teacher who s",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-01T04:00:07+0000",
-   "permalink": "https://www.instagram.com/reel/DfL0xzYziBp/",
-   "like_count": 15,
-   "comments_count": 4,
-   "insights": {
-    "views": 357,
-    "reach": 254,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 20,
-    "ig_reels_avg_watch_time": 5444
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.39,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 20.1
   }
  ]
 }
