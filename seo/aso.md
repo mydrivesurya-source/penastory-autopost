@@ -131,3 +131,63 @@ right after a reader finishes a book or a chapter, never on first launch. No inc
 Text: `Books by Indian authors  |  Kids' stories, Ramayana, romance  |  Read on your phone`
 Show 3 real covers (2Min Stories, RAMAYANA, Four Hearts One Story) on the right; keep text on the left third so it isn't
 covered by the play button on video listings.
+
+---
+
+## 2026-12-07 (afternoon run): what wins Play search for our keywords, a reading-not-games angle, winter-break event
+
+### Re-check (7 Dec 2026, 14:50 IST)
+- **Play:** still unchanged: title "Pen a Story", ~60-word description, **last updated 7 Oct 2025**, 500+ downloads.
+  The 5 Dec rewrite is still the first job; nothing below works as well until that is pasted.
+- **App Store:** unchanged.
+
+### What I found in Play search (India, 7 Dec)
+Searched Play for the terms our blog targets and read the top 5 results for each:
+- **"ramayana for kids":** all 5 are games or puzzle apps (Ramayan Stories: Jigsaw Puzzle, Lipi Epics: Mahabharat Ramayan,
+  Ramayana: Journey of Shri Ram, Ramayana: Clash of Ram, Ramayan: Hanuman & Vanara Sena). **Not one is a book to read.**
+  Every one has "Ramayan/Ramayana" in the app title. Lipi Epics (updated 12 Nov 2026) opens with
+  "Turn Screen Time Into Learning Time!"; Journey of Shri Ram (updated 8 Nov 2026) lists its 10 stages as bullets.
+- **"bedtime stories":** all 5 top results have "Bedtime Stories" or "Bedtime Books" in the title.
+- **"short stories":** Tricky Dramas, Short Stories for Kids to Read, Wattpad, Short Story Lovers, Inkitt; again the phrase sits in the title.
+- **"indian ebooks":** Google Play Books, Libby, generic eBook readers. No Indian publisher in the top 5.
+
+Takeaway: on Play the title and the first lines of the description carry most of the search weight, and the
+"read the Ramayana with your child" slot is empty because competitors are games and videos. That is our opening.
+
+### 1. Short description A/B test (Play Console -> Grow -> Store listing experiments)
+Run once the 5 Dec listing is live. Test the short description only, 50/50, for at least 7 days, with
+"first-time installers" as the metric. Keep the 5 Dec line as control:
+- **Control (72/80):** `Read Indian authors: kids' stories, Ramayana, romance & self-help eBooks`
+- **Variant B (77/80):** `Ramayana and bedtime stories to read with your child, by Indian authors`
+- **Variant C (66/80):** `Short stories and eBooks by Indian authors. Read before bed or on the metro`
+B goes after the empty "Ramayana, but a book" slot; C goes after "short stories". Keep whichever wins, then test the next.
+
+### 2. "Reading, not another game" paragraph (both stores)
+Parents comparing us with the Ramayana games and video apps need a reason to pick a book. Add this as the second paragraph
+of the full description (Play) and description (App Store), right after the opening:
+```
+Looking for screen time that is actually reading? RAMAYANA by Vamsi Krishna Dasari tells Rama's story in short chapters
+a child can read alone or with you at bedtime. No levels, no ads between pages, just the story.
+```
+(Surya: delete "no ads between pages" if the app shows ads anywhere. I could not check this from outside the app.)
+
+### 3. Winter-break event (App Store In-App Events + Play Promotional content)
+Schools in many states break in late December and families travel. Our 7 Dec blog post is about reading on train journeys,
+so the store and the site can say the same thing in the same weeks. Run 20 Dec 2026 to 4 Jan 2027.
+- **App Store Connect -> In-App Events** (event name ≤30, short description ≤50, long description ≤120):
+  - Event name (26): `Winter Break Story Shelf`
+  - Short description (45): `Short stories for trains, flights and car rides`
+  - Long description (113): `2Min Stories, RAMAYANA and more by Indian authors, picked for long journeys. Download before you leave and read on the way.`
+  - Badge: "Special Event". Event card image: three covers (2Min Stories, RAMAYANA, The Rise of Sun's Grove) on a train-window background.
+- **Play Console -> Grow -> Promotional content**, type **"Event"**: same name and short text as above. Link the deep link to the 2Min Stories book page if the app supports deep links.
+(Only claim "download to read offline" if the app really supports offline reading; the long description above avoids saying it.)
+
+### 4. Play app tags (Play Console -> Store presence -> Store settings -> Manage tags)
+Play lets you pick up to 5 tags that describe the app's content. Tags help Play place the app next to similar apps
+(today it sits next to generic readers). Choose from Play's list the closest matches to:
+books / eBooks, short stories, children's books or kids' stories, mythology, fiction. Check the tag list for exact names.
+
+### 5. Same words on the site and the store (for the developer / Surya)
+Once the queued blog posts are live they send readers to Play with `referrer=utm_source%3Dblog...`. After a week, open the
+Play Console acquisition report (store listing acquisitions, tracked channels / UTM view) and compare installs from `blog`, `linkedin` and `quora`. Paste the numbers into seo/worklog.md (or tell the scheduled task)
+so the keyword choices can follow what installs, not only what ranks.
