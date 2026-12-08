@@ -191,3 +191,54 @@ books / eBooks, short stories, children's books or kids' stories, mythology, fic
 Once the queued blog posts are live they send readers to Play with `referrer=utm_source%3Dblog...`. After a week, open the
 Play Console acquisition report (store listing acquisitions, tracked channels / UTM view) and compare installs from `blog`, `linkedin` and `quora`. Paste the numbers into seo/worklog.md (or tell the scheduled task)
 so the keyword choices can follow what installs, not only what ranks.
+
+## 2026-12-08 (afternoon run): Ramayana slot is filling up, iOS keyword clean-up, teen page, German listing, trailer
+
+### Re-check (8 Dec 2026, 14:45 IST)
+- **Play:** unchanged ("Pen a Story", ~60-word description with "Dive into books", **last updated 7 Oct 2025**, 500+ downloads).
+- **App Store:** unchanged (subtitle "Where readers feel the ink", description = v1.0.3 release notes, language: English only, no ratings shown yet).
+  The 5 Dec rewrite is still job one.
+
+### What changed among competitors (searched Play India + App Store India today)
+- **Play "indian mythology stories":** a new book-style app, *Stories of Hinduism — Ramayana* (picture on every page, read-aloud), went live on **6 Dec 2026**
+  (1+ downloads). *Epic Mahabharata: Story app* has 10K+ installs, updated Aug 2026. *Krishna Stories Game* has 50L+ installs and was updated 30 Nov 2026.
+  So the "Ramayana as a real book" slot from the 7 Dec note is no longer empty. Our edge over them is a **named author and an edited, published book**, which none of them say.
+- **App Store "ramayana":** 3 of the top 8 are games; the books that rank are *Ramayan In hindi language* (1,553 ratings), *Ramayan RamCharitManas* and
+  *Ramayana: Ram Katha & Manas*. Indian searchers type **"ramayan"** (no final a) as often as "ramayana"; our keyword field only has the second.
+- **App Store "short stories":** the top 6 are all short-drama video apps (DramaBox, ReelShort, Kuku TV, GoodShort...). We can't win "short" on iOS; the word is wasted there.
+- **App Store "pen a story":** we are #1, with 0 ratings shown. Brand search is fine; ratings are the gap (see the 6 Dec in-app review note).
+
+### 1. App Store keyword field v2 (replaces the 5 Dec line once the 5 Dec subtitle "Indian eBooks for every age" is live)
+Apple already indexes words in the name and subtitle, so "indian" and "ebook" in the keyword field were doubled up, and "short"/"english" can't rank (above).
+- **Keywords (96/100):** `stories,kids,children,ramayana,ramayan,mythology,bedtime,authors,romance,novel,reading,teen,epic`
+- Changes: removed `ebook, indian` (in subtitle), `short, english` (won't rank); added `ramayan` (Hindi spelling people type), `children`, `teen`, `epic`.
+
+### 2. Trust line against the new Ramayana / Mahabharata story apps (both stores, description paragraph 3)
+```
+Every book here is written by a named Indian author and edited by a publishing house, not crowd-posted.
+Read a preview before you buy.
+```
+(144 characters. Same idea, shorter, for a screenshot caption: "Real books by Indian authors, edited and published".)
+
+### 3. Second Custom Product Page / custom store listing: "Mythology for teens" (ties to the 8 Dec blog post)
+App Store Connect -> Custom Product Pages -> new page; Play Console -> Custom store listings (target via the blog's UTM link once live).
+- **Page name (internal):** `Mythology for teens`
+- **Promotional text (154/170):** `RAMAYANA in short chapters, plus an original fantasy, The Rise of Sun's Grove. Stories a teenager can finish on the bus. Preview any book free in the app.`
+- **Screenshot order:** 1 RAMAYANA cover + "Rama's story, short chapters" · 2 The Rise of Sun's Grove cover + "An original Indian fantasy" ·
+  3 reader screen + "Read on the bus, before class, before bed" · 4 preview screen + "Read a preview before you buy".
+- Link this page (its `ppid` URL) from the teen post's iOS button in a later edit, so teen-post visitors land on teen screenshots.
+
+### 4. German App Store localization for RAMAYANA (App Store Connect -> App Information -> Localizable info -> add German)
+The /ramayana/ page says the book is an **English and German eBook** and has a "When Indian mythology meets Germany" section, but the App Store listing has
+English only, so German iPhone users searching in German never see us. Add a German (de-DE) localization; it is indexed in the German storefront:
+- **Subtitle (30/30):** `Indische Geschichten als eBook`
+- **Promotional text (115/170):** `RAMAYANA von Vamsi Krishna Dasari: Ramas Reise in 13 kurzen, illustrierten Kapiteln. Lies die Leseprobe in der App.`
+- **Keywords (≤100):** `ramayana,indien,mythologie,kinderbuch,geschichten,ebook,lesen,epos,kinder,märchen`
+- Check first that the German edition is actually buyable inside the iOS app and that the app is available in Germany (Pricing and Availability).
+  Have a German speaker check the text before pasting.
+
+### 5. Use the Ramayana launch trailer on Play
+The /ramayana/ page already has a launch video (wp-content/plugins/penastory-ramayana/assets/launch-video.mp4). Play shows a video at the top of the
+listing if you add a YouTube URL: upload the trailer to the Pen A Story YouTube channel (public or unlisted, ads off), then Play Console ->
+Main store listing -> Video -> paste the URL. Pair it with the 6 Dec feature graphic (the graphic becomes the video thumbnail).
+On the App Store an app preview must mostly show the app itself, so record a 15-30 sec screen capture instead: open RAMAYANA, page through 2 chapters, end on the cover.
