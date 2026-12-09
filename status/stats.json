@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T16:19:02.512282Z",
+ "at": "2026-12-09T16:11:48.050853Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 457,
@@ -17,8 +17,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 61,
-    "reach": 35,
+    "views": 68,
+    "reach": 39,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -31,7 +31,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 2.1
+   "virality": 2.2
   },
   {
    "id": "17898244407432270",
@@ -43,12 +43,12 @@
    "like_count": 5,
    "comments_count": 0,
    "insights": {
-    "views": 246,
-    "reach": 169,
+    "views": 247,
+    "reach": 170,
     "saved": 0,
     "shares": 1,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 4128
+    "ig_reels_avg_watch_time": 4114
    },
    "spec": "",
    "rates": {
@@ -68,12 +68,12 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 90,
-    "reach": 68,
+    "views": 91,
+    "reach": 69,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3668
+    "ig_reels_avg_watch_time": 3681
    },
    "spec": "",
    "rates": {
@@ -93,12 +93,12 @@
    "like_count": 22,
    "comments_count": 0,
    "insights": {
-    "views": 319,
+    "views": 320,
     "reach": 232,
     "saved": 0,
     "shares": 0,
     "total_interactions": 22,
-    "ig_reels_avg_watch_time": 10812
+    "ig_reels_avg_watch_time": 10773
    },
    "spec": "",
    "rates": {
@@ -144,7 +144,7 @@
    "comments_count": 0,
    "insights": {
     "views": 200,
-    "reach": 109,
+    "reach": 110,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
@@ -169,16 +169,16 @@
    "like_count": 13,
    "comments_count": 7,
    "insights": {
-    "views": 280,
-    "reach": 199,
+    "views": 281,
+    "reach": 201,
     "saved": 0,
     "shares": 24,
     "total_interactions": 44,
-    "ig_reels_avg_watch_time": 7400
+    "ig_reels_avg_watch_time": 7368
    },
    "spec": "",
    "rates": {
-    "share_rate": 12.06,
+    "share_rate": 11.94,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -194,12 +194,12 @@
    "like_count": 37,
    "comments_count": 2,
    "insights": {
-    "views": 1003,
-    "reach": 573,
+    "views": 1004,
+    "reach": 576,
     "saved": 0,
     "shares": 2,
     "total_interactions": 41,
-    "ig_reels_avg_watch_time": 6397
+    "ig_reels_avg_watch_time": 6391
    },
    "spec": "",
    "rates": {
@@ -270,8 +270,8 @@
    "like_count": 1,
    "comments_count": 0,
    "insights": {
-    "views": 47,
-    "reach": 22,
+    "views": 52,
+    "reach": 23,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
