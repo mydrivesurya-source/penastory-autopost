@@ -242,3 +242,47 @@ The /ramayana/ page already has a launch video (wp-content/plugins/penastory-ram
 listing if you add a YouTube URL: upload the trailer to the Pen A Story YouTube channel (public or unlisted, ads off), then Play Console ->
 Main store listing -> Video -> paste the URL. Pair it with the 6 Dec feature graphic (the graphic becomes the video thumbnail).
 On the App Store an app preview must mostly show the app itself, so record a 15-30 sec screen capture instead: open RAMAYANA, page through 2 chapters, end on the cover.
+
+## 2026-12-09 (afternoon run): kids' search words, a "written by people" trust line, Play family settings
+
+### Re-check (9 Dec 2026, 14:50 IST)
+- **Play:** unchanged ("Pen a Story", description opens "Dive into books . Our platform give readers...", **last updated 7 Oct 2025**, 500+ downloads).
+- **App Store:** unchanged (v1.0.3, subtitle "Where readers feel the ink", no ratings shown). The 5 Dec rewrite is still job one.
+
+### What wins Play India search for kids' reading (searched today)
+- **"stories for kids english":** all top 10 carry *Stories* + *Kids/Bedtime* in the app name: English Stories Kids - Offline (10L+), English Kids Stories,
+  Little Stories: Bedtime Books (50L+), Bedtime Books Stories For Kids, Short Stories for Kids to Read... None is by a publisher with named Indian authors.
+- **"kids ebooks" / "reading challenge kids":** Epic: Kids' Books & Reading (1Cr+, updated 16 Nov 2026) is #1 for both; short description
+  "Learn with read-to-me books, ebooks, stories & videos for grade school children". A small app literally named *Reading Challenge* ranks #1 for that phrase.
+- **Little Stories (50L+)** opens its description with "Our authors and illustrators don't use generative AI". Parents now look for this.
+- Our listing has none of the words "kids", "children", "bedtime" or "English" anywhere, so Play has nothing to match us on for the whole kids cluster
+  that all 4 queued blog posts target.
+
+### 1. Kids paragraph for the Play full description (paste as paragraph 2 of the 5 Dec description)
+Play indexes the full description, so put the exact phrases parents type in plain sentences (not a keyword list, which Play penalises):
+```
+For parents: bedtime stories and short English stories for kids, written by Indian authors. 2Min Stories has
+stories short enough for one bedtime. RAMAYANA tells Rama's journey for children in 13 short illustrated chapters.
+Good for a winter-break reading challenge, a long train journey or ten minutes before bed.
+```
+(314 characters. Every book named is in the app today; adds "kids", "children", "bedtime", "English", "reading challenge".)
+
+### 2. "Written by people" trust line (both stores; Play description paragraph 1, App Store promotional text)
+Only paste if it is true for every book in the app (text and illustrations). If any cover or illustration used AI tools, skip this one.
+- **Play / App Store description line:** `Every book is written by a real Indian author and edited by our publishing team. No AI-written stories.`
+- **App Store promotional text (117/170):** `Stories for kids, Ramayana and more, written by Indian authors and edited by a publishing house. No AI-written books.`
+- **Screenshot caption (5th slot):** `Written by people. Edited by a publisher.`
+Note: one block of the App Store page's data shows the phrase "AI-Powered Reading Companion" (flagged 6 Dec). If that is our own text, remove it in
+the same update; it contradicts this line and files us with AI tools instead of books.
+
+### 3. Play "Target audience and content" check (Play Console -> Policy and programs -> App content)
+Our blog sends parents to the app with kids' books. If the target audience declared there includes ages under 13, Google's Families policy applies
+(ads, data collection and content must be suitable for children). If it is 13+ only, Play may not show us to parents browsing the Kids area.
+Ask the developer which ages are declared. Decide one of:
+- **13+ only, kids' books bought by parents:** keep it, and say "for parents to read with their children" in the description (item 1 already does).
+- **Include under-13s:** check the Families policy requirements first (no third-party ad SDKs that aren't Families-certified, privacy policy covers children).
+Don't change this declaration without the developer: a wrong answer can get the app pulled from Play.
+
+### 4. Short description variant D for the 7 Dec experiment (run after B vs C finishes)
+- **Variant D (75/80):** `Bedtime stories for kids, Ramayana and eBooks by Indian authors, in English`
+Matches the "stories for kids english" wording that the top 10 apps rank on, while keeping the publisher angle none of them have.
