@@ -286,3 +286,53 @@ Don't change this declaration without the developer: a wrong answer can get the 
 ### 4. Short description variant D for the 7 Dec experiment (run after B vs C finishes)
 - **Variant D (75/80):** `Bedtime stories for kids, Ramayana and eBooks by Indian authors, in English`
 Matches the "stories for kids english" wording that the top 10 apps rank on, while keeping the publisher angle none of them have.
+
+## 2026-12-10 (afternoon run): adult readers, the web-novel crowd, commute captions, New Year event
+
+### Re-check (10 Dec 2026, 14:45 IST)
+- **Play:** unchanged (description opens "Dive into books . Our platform give readers...", **last updated 7 Oct 2025**, 500+ downloads).
+- **App Store:** unchanged (v1.0.3, subtitle "Where readers feel the ink", release notes still the launch text). The 5 Dec rewrite is still job one.
+
+### What wins Play India search for adult reading words (searched today)
+Today's blog post targets adult commuters, so I checked the words an adult types instead of the kids' words checked on 9 Dec.
+- **"english novels":** #1 is *Novels & Books English Offline* (50L+), an app of public-domain classics that sells "works without internet".
+  #2-10 are web-novel apps: Inkitt (50L+), AlphaNovel, Wattpad, GoodNovel (1Cr+), Allnovel, FantacyStory, MegaNovel, Novelclub, WebNovel.
+- **"romance novels":** AnyStories, GoodNovel, Inkitt, Dreame, FictionMe, Wattpad, WebNovel, Buenovela, Pratilipi (5Cr+). All web-novel/serial apps.
+- **"short reads":** a kids' app, then Readink (10L+), ReadShort (short dramas), GoodNovel, Tapon, Inkitt. "Short" now pulls in drama-video apps on Play too, not just iOS.
+- **"books to read offline":** ReadEra, Play Books, Wattpad, Libby, Kindle, Inkitt, GoodNovel, PocketBook, Epic, Pratilipi.
+- What they sell: GoodNovel "500,000+ original books... 1,000+ new chapters added daily"; Readink "100,000+ serialized stories", mafia/billionaire/werewolf
+  romance. Their model is endless chapters unlocked with coins. None of them is a publisher of edited, complete books by named Indian authors.
+- So for adults we can't win on volume. The gap is the reader who is tired of chapter-coin apps and wants a finished, edited book. Say that plainly.
+
+### 1. Adult paragraph for the Play full description (paste as paragraph 3, after the 9 Dec kids paragraph)
+Plain sentences with the words adults type ("novels", "romance", "thriller", "self-help", "English", "commute"):
+```
+For grown-up readers: English novels and short books by Indian authors, edited by a publishing house. A mystery
+like Perfume by Bhadrinath Pulagam, Secret Folder by Siva S Paluri, the friendship-and-love story Four Hearts,
+One Story by Vishal Varshney, and short self-help reads like Minimalist Living and Limitless. Each book is
+complete, so you can start on the metro and finish it in a week of rides.
+```
+(All five titles are in the app today, per their product pages and today's post. No "offline" claim: only add "read without internet" once the developer confirms it works.)
+
+### 2. "Complete books, not endless chapters" line (Play description line 2 + App Store promotional text)
+Only paste if it is true that a reader buys a whole book once inside the app (not chapter by chapter with coins). Product pages show one price per book, so it looks true; confirm with the developer.
+- **Description line:** `Complete books, not endless chapters. Buy a book once and read it to the last page.`
+- **App Store promotional text (120/170):** `Complete novels and short books by Indian authors. No endless chapters, no coins per chapter. Read on your commute.`
+- **Short description variant E for the Store listing experiment (76/80):** `Complete books by Indian authors. No endless chapters, no coins per chapter.`
+  Run E against the control once the kids variant D test ends; it speaks to the adult reader leaving GoodNovel/Readink-type apps.
+
+### 3. Commute screenshot set for an App Store Custom Product Page "Read on the metro" (and Play custom store listing)
+Point today's blog post and LinkedIn link at this page (custom product page URL with `?ppid=`; Play custom listing works with the referrer link). Captions, in order:
+1. `Read on the metro` (cover grid: Perfume, Secret Folder, Four Hearts One Story)
+2. `One chapter a stop. Finish a whole book this month.` (51 chars; reading screen)
+3. `Mystery, romance, drama, self-help by Indian authors` (genre browse screen)
+4. `Pick up where you left off` (only if the app keeps your page; confirm first)
+5. `Free app. Buy only the books you want.` (store/book page with price visible; keeps the never-call-books-free rule)
+
+### 4. New Year reading event (App Store In-App Event + Play Promotional content), 1-31 Jan 2027
+Follows the 20 Dec-4 Jan winter-break kids event (7 Dec draft), so the store page has an adult event ready as soon as that ends.
+- **Event name (29/30):** `New Year: 1 book a month club`
+- **Short description (49/50):** `One book a month by an Indian author, on your ride`
+- **Long description:** `Make 2027 the year you read again. Pick one book a month from Indian authors, read a chapter on your commute, and finish it by month-end. Start with Perfume, Four Hearts, One Story or Minimalist Living.`
+- **Badge:** Challenge. Submit by 20 Dec (Apple review takes a few days; events can be published up to 14 days early).
+- Blog tie-in: the 10 Dec commute post already has a 4-week habit plan; link to the event from it in January.
