@@ -336,3 +336,47 @@ Follows the 20 Dec-4 Jan winter-break kids event (7 Dec draft), so the store pag
 - **Long description:** `Make 2027 the year you read again. Pick one book a month from Indian authors, read a chapter on your commute, and finish it by month-end. Start with Perfume, Four Hearts, One Story or Minimalist Living.`
 - **Badge:** Challenge. Submit by 20 Dec (Apple review takes a few days; events can be published up to 14 days early).
 - Blog tie-in: the 10 Dec commute post already has a 4-week habit plan; link to the event from it in January.
+
+## 2026-12-11 (afternoon run): "reading habit" is an open Play keyword, data-safety check, habit paragraph
+
+### Re-check (11 Dec 2026, 14:45 IST)
+- **Play:** unchanged (last updated 7 Oct 2025, 500+ downloads, rated 3+, in-app purchases, category shown under Family).
+- **App Store:** unchanged (v1.0.3, category Books, 4+). The 5 Dec rewrite is still job one.
+
+### What wins Play India search for habit words (searched today, tied to today's "one book a month" blog post)
+- **"reading habit":** Readaily: Book & Reading Log (1K+), Habit Tracker, MindUP.AI: Build Reading Habit (1K+), Loop Habit Tracker,
+  Habits, Habit Book, everyday, Readbit: Book Tracker & Habits (100+), Bookmory (10L+), Habit Radar.
+  Several of the top 10 have only 100+ to 1K+ installs, so this is a term a 500+ app can realistically rank for, as long as the words
+  "reading habit" are in the title or short description. None of these apps has any books in it; they are logs. We are the only one
+  where the reader actually gets a book to read.
+- **"reading challenge":** owned by kids' learn-to-read apps (Readability, Duolingo ABC, Endless Reader). Not our searcher; skip.
+- **"book reading app india":** ReadEra, Play Books, Kindle, Pratilipi, Wattpad, MyFavReads, PocketBook. Head term, too strong for now.
+
+### 1. Short description variant F for the Store listing experiment (76/80)
+`Build a reading habit with complete eBooks by Indian authors. Kids & adults.`
+Run it after variants D (kids) and E (adults). It is the only variant that targets a low-competition Play search term.
+
+### 2. "Reading habit" paragraph for the Play full description (paste as the last paragraph before the book list)
+Uses the exact words people search, and only claims what the app does (sells and shows books):
+```
+Want to build a reading habit? Pick one book a month. Read one chapter on the metro, in the lunch break or before
+bed, and finish it by the end of the month. Start with a short one: 2Min Stories by Surya Teja for children, or
+Four Hearts, One Story by Vishal Varshney for grown-ups. Our blog has a free 12-month plan for 2027.
+```
+(The "free" here refers to the blog plan, not the books. Link: penastory.com/one-book-a-month-reading-challenge/ once it is live.)
+
+### 3. App Store keyword field v3 (swap 2 words in the 11 Dec v2 line)
+- **Keywords (99/100):** `stories,kids,children,ramayana,ramayan,mythology,bedtime,authors,romance,novel,habit,teen,epic,goal`
+- Change: `reading` out (Apple matches it from "Read..." in the subtitle/promotional copy and it is a head term we can't win), `habit` and `goal` in,
+  so "reading habit" and "reading goal" searches can match name + keyword combinations.
+
+### 4. Data safety: check the declaration before New Year traffic arrives
+Play shows "This app may collect: Personal info, Financial info and 5 others". For a reading app, seven data types look heavy next to
+book-log rivals that declare one or two, and parents (the kids' searches from 9 Dec) read this section.
+Ask the developer which of the seven the app really collects. If any are declared "just in case" (e.g. location, app activity,
+device IDs not used), remove them in Play Console > App content > Data safety. Do not remove anything the app or its payment SDK
+does collect; a wrong declaration gets the app pulled.
+
+### 5. Play "Website" field
+The Play "Website" link is `https://penastory.com` (home page). Set it to `https://penastory.com/app-download/` instead, so anyone tapping it from the store lands on
+the page that explains app-only eBooks vs the two paperbacks, not the shop.
