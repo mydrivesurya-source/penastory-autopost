@@ -1,12 +1,62 @@
 {
- "at": "2026-12-11T16:15:40.599643Z",
+ "at": "2026-12-12T16:18:05.138299Z",
  "profile": {
   "username": "pen_a_story",
-  "followers_count": 458,
-  "media_count": 284,
+  "followers_count": 459,
+  "media_count": 286,
   "id": "29212945964981930"
  },
  "posts": [
+  {
+   "id": "18428962756157234",
+   "caption": "Bedtime is about to change in your house. 🌙\n\nThree little friends are moving int",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T13:30:06+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2ajS5z6L2/",
+   "like_count": 2,
+   "comments_count": 0,
+   "insights": {
+    "views": 24,
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 3204
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 1.2
+  },
+  {
+   "id": "18477170374140887",
+   "caption": "You’ve chanted it a thousand times. But have you ever stopped to ask… why 40 ver",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-11T19:26:11+0000",
+   "permalink": "https://www.instagram.com/reel/Dg0ebeugx-h/",
+   "like_count": 136,
+   "comments_count": 0,
+   "insights": {
+    "views": 1574,
+    "reach": 1324,
+    "saved": 8,
+    "shares": 4,
+    "total_interactions": 151,
+    "ig_reels_avg_watch_time": 6459
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.3,
+    "save_rate": 0.6,
+    "follow_rate": 0.0
+   },
+   "virality": 111.7
+  },
   {
    "id": "18107904680035214",
    "caption": "Your CV gets read long before anyone calls you. More and more, the first reader ",
@@ -17,8 +67,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 78,
-    "reach": 44,
+    "views": 79,
+    "reach": 45,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -43,12 +93,12 @@
    "like_count": 5,
    "comments_count": 0,
    "insights": {
-    "views": 248,
-    "reach": 171,
+    "views": 249,
+    "reach": 172,
     "saved": 0,
     "shares": 1,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 4100
+    "ig_reels_avg_watch_time": 4065
    },
    "spec": "",
    "rates": {
@@ -73,7 +123,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3651
+    "ig_reels_avg_watch_time": 3734
    },
    "spec": "",
    "rates": {
@@ -90,15 +140,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-01T19:26:59+0000",
    "permalink": "https://www.instagram.com/reel/DgauYpvSyik/",
-   "like_count": 22,
+   "like_count": 23,
    "comments_count": 0,
    "insights": {
-    "views": 322,
+    "views": 327,
     "reach": 234,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 22,
-    "ig_reels_avg_watch_time": 10711
+    "total_interactions": 23,
+    "ig_reels_avg_watch_time": 10830
    },
    "spec": "",
    "rates": {
@@ -106,7 +156,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 14.2
+   "virality": 14.8
   },
   {
    "id": "18005462219806442",
@@ -118,16 +168,16 @@
    "like_count": 7,
    "comments_count": 1,
    "insights": {
-    "views": 131,
-    "reach": 97,
+    "views": 132,
+    "reach": 98,
     "saved": 0,
     "shares": 6,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 6655
+    "ig_reels_avg_watch_time": 6603
    },
    "spec": "",
    "rates": {
-    "share_rate": 6.19,
+    "share_rate": 6.12,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -140,14 +190,14 @@
    "media_product_type": "FEED",
    "timestamp": "2026-11-28T04:53:28+0000",
    "permalink": "https://www.instagram.com/p/DgRcJvpt815/",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "insights": {
-    "views": 202,
-    "reach": 112,
+    "views": 208,
+    "reach": 115,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 5,
+    "total_interactions": 6,
     "follows": 0,
     "profile_visits": 0
    },
@@ -157,7 +207,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 4.5
+   "virality": 5.1
   },
   {
    "id": "18091173632295053",
@@ -169,16 +219,16 @@
    "like_count": 13,
    "comments_count": 7,
    "insights": {
-    "views": 281,
-    "reach": 201,
+    "views": 282,
+    "reach": 202,
     "saved": 0,
     "shares": 24,
     "total_interactions": 44,
-    "ig_reels_avg_watch_time": 7368
+    "ig_reels_avg_watch_time": 7334
    },
    "spec": "",
    "rates": {
-    "share_rate": 11.94,
+    "share_rate": 11.88,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -199,7 +249,7 @@
     "saved": 0,
     "shares": 2,
     "total_interactions": 41,
-    "ig_reels_avg_watch_time": 6392
+    "ig_reels_avg_watch_time": 6406
    },
    "spec": "",
    "rates": {
@@ -915,7 +965,7 @@
     "saved": 14,
     "shares": 4,
     "total_interactions": 144,
-    "ig_reels_avg_watch_time": 11784
+    "ig_reels_avg_watch_time": 11805
    },
    "spec": "",
    "rates": {
@@ -974,56 +1024,6 @@
     "follow_rate": 0.0
    },
    "virality": 19.2
-  },
-  {
-   "id": "18120685685072551",
-   "caption": "Great Respect (tribute)\nTwo words a teacher never forgets: “Great Respect.” 🫡\nTa",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-05T10:05:06+0000",
-   "permalink": "https://www.instagram.com/reel/DfWxpfVzJPE/",
-   "like_count": 21,
-   "comments_count": 4,
-   "insights": {
-    "views": 406,
-    "reach": 276,
-    "saved": 0,
-    "shares": 26,
-    "total_interactions": 51,
-    "ig_reels_avg_watch_time": 8594
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 9.42,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 98.6
-  },
-  {
-   "id": "18398667523202548",
-   "caption": "8 cities. 10 chapters. One missing girl. 🗺️🔴 Follow the trail.\n\n📍 BOMBAY. A sist",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-04T20:58:52+0000",
-   "permalink": "https://www.instagram.com/reel/DfVXhSoTT1S/",
-   "like_count": 19,
-   "comments_count": 2,
-   "insights": {
-    "views": 1215,
-    "reach": 1041,
-    "saved": 5,
-    "shares": 1,
-    "total_interactions": 28,
-    "ig_reels_avg_watch_time": 10931
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.1,
-    "save_rate": 0.48,
-    "follow_rate": 0.0
-   },
-   "virality": 37.6
   }
  ]
 }
