@@ -380,3 +380,56 @@ does collect; a wrong declaration gets the app pulled.
 ### 5. Play "Website" field
 The Play "Website" link is `https://penastory.com` (home page). Set it to `https://penastory.com/app-download/` instead, so anyone tapping it from the store lands on
 the page that explains app-only eBooks vs the two paperbacks, not the shop.
+
+---
+
+## 2026-12-12 (afternoon run): whole books vs summary apps, an open "freedom fighters" slot, Republic Day event
+
+### Re-check (12 Dec 2026, 14:50 IST)
+- **Play:** unchanged (last updated 7 Oct 2025).
+- **App Store:** unchanged (v1.0.3, subtitle "Where readers feel the ink", no ratings shown). The 5 Dec rewrite is still job one.
+
+### What wins Play India search (searched today, tied to today's gift post and the self-help / Unforgotten Heroes fixes)
+- **"self help books" / "motivational books":** Bookey, Headway, Blinkist, BookSnap ("15min a book"), Mindnova and offline
+  quote/story collections. Every big one sells *summaries*. Nobody in the top 10 sells the whole book by a named author.
+- **"freedom fighters stories":** a weak results page: a photo-frame editor (Freedom Fighters Photo Editor, 5K+), a small
+  "Freedom Fighters" app (1K+), then general story apps (Pratilipi, Pocket FM, kids' short stories). No book about Netaji, Gandhi
+  and Nehru appears. A 500+ app with the right words in its listing can realistically show here, and demand peaks before
+  Republic Day (26 Jan).
+- **"biography books":** generic "famous people biography" reference apps; again no publisher with an actual book.
+
+### 1. Self-help paragraph for the Play full description (paste after the adult paragraph from 10 Dec)
+Answers the summary apps head-on without naming them, and only claims what the app does:
+```
+Prefer the whole book to a 15-minute summary? Read complete self-help eBooks by Indian writers:
+Minimalist Living (declutter your home and your schedule), Love Life and Work (career and family without burning out)
+and Limitless (for when you feel stuck). Read a preview first, buy only what you want, keep it in your library.
+```
+
+### 2. Freedom-fighters paragraph for the Play full description (and the App Store description)
+```
+THE UNFORGOTTEN HEROES: Netaji Subhas Chandra Bose, Mahatma Gandhi and Jawaharlal Nehru in short, simple biographies
+for students from Class 6, parents and teachers. Courage, truth and vision, told chapter by chapter.
+Read the eBook in the app, or order the paperback from penastory.com.
+```
+Check first: the website's product page /product/the-unforgotten-heroes/ describes the book as *fiction about ordinary,
+forgotten people*, while the landing page /the-unforgotten-heroes-sp/ says it is biographies of the three leaders. Use the
+paragraph above only once the in-app description matches the landing page (see worklog, 12 Dec).
+
+### 3. Short description variant G for the Store listing experiment (77/80)
+`Complete eBooks by Indian authors: self-help, freedom fighters, kids' stories`
+Run after D, E and F. It adds the two searches checked today without dropping "Indian authors".
+
+### 4. Republic Day In-App Event / Promotional Content (both stores)
+- **Name (App Store ≤30):** `Republic Day: Read the Heroes` (29)
+- **Short description (≤50):** `Netaji, Gandhi and Nehru, in a book for students` (48)
+- **Long description:**
+  `Read The Unforgotten Heroes before 26 January: short biographies of Netaji Subhas Chandra Bose, Mahatma Gandhi and
+  Jawaharlal Nehru, written in simple language for students and families. Read a chapter a day with your child.`
+- **Dates:** 15-26 Jan 2027. Badge: Special Event (App Store). On Play, use Promotional Content (LiveOps) with the same text.
+  Submit the App Store event by 5 Jan (review takes days; events can be shown up to 14 days ahead).
+- Only run it if the paid/free status of the eBook in the app is stated correctly; never call the book free.
+
+### 5. Gift-season promotional text (App Store, ≤170, swap in until 31 Dec)
+`Giving a book this Christmas? Paperbacks of The Indian Cyclist and The Unforgotten Heroes ship across India; every other title reads in the app.` (144)
+Matches today's blog post /gift-ideas-for-book-lovers-india/ so gift searchers who tap the iOS button see the same message.
