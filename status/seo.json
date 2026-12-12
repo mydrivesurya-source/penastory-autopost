@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T14:44:14+05:30",
+ "checked_at": "2026-12-12T18:43:10+05:30",
  "waiting": [
   "seo/posts/2026-12-05-ramayana-for-kids-in-english.md: add WP_USER and WP_APP_PASSWORD secrets",
   "seo/posts/2026-12-07-stories-for-kids-on-train-journeys.md: add WP_USER and WP_APP_PASSWORD secrets",
@@ -30,6 +30,7 @@
   "seo/linkedin/2026-12-08.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
   "seo/linkedin/2026-12-09.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
   "seo/linkedin/2026-12-10.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-11.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets"
+  "seo/linkedin/2026-12-11.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
+  "seo/linkedin/2026-12-12.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets"
  ]
 }
