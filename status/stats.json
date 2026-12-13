@@ -1,28 +1,28 @@
 {
- "at": "2026-12-12T16:18:05.138299Z",
+ "at": "2026-12-13T16:10:08.400832Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 459,
-  "media_count": 286,
+  "media_count": 288,
   "id": "29212945964981930"
  },
  "posts": [
   {
-   "id": "18428962756157234",
-   "caption": "Bedtime is about to change in your house. 🌙\n\nThree little friends are moving int",
+   "id": "18103079801435735",
+   "caption": "Meet Milo. 🦊\n\nHe’s a little scared of the dark forest. He goes in anyway, becaus",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "timestamp": "2026-12-12T13:30:06+0000",
-   "permalink": "https://www.instagram.com/reel/Dg2ajS5z6L2/",
+   "timestamp": "2026-12-13T14:00:07+0000",
+   "permalink": "https://www.instagram.com/reel/Dg5CyjTTIEx/",
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 24,
-    "reach": 20,
+    "views": 22,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3204
+    "ig_reels_avg_watch_time": 1694
    },
    "spec": "",
    "rates": {
@@ -33,29 +33,79 @@
    "virality": 1.2
   },
   {
+   "id": "17992754037120748",
+   "caption": "Some nights, fear speaks louder than faith. Then you remember a name. 🔥\n\nJai Han",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-13T05:30:05+0000",
+   "permalink": "https://www.instagram.com/reel/Dg4IcHozL4M/",
+   "like_count": 2,
+   "comments_count": 0,
+   "insights": {
+    "views": 31,
+    "reach": 27,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 3984
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 1.3
+  },
+  {
+   "id": "18428962756157234",
+   "caption": "Bedtime is about to change in your house. 🌙\n\nThree little friends are moving int",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T13:30:06+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2ajS5z6L2/",
+   "like_count": 2,
+   "comments_count": 0,
+   "insights": {
+    "views": 117,
+    "reach": 106,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 2070
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 2.2
+  },
+  {
    "id": "18477170374140887",
    "caption": "You’ve chanted it a thousand times. But have you ever stopped to ask… why 40 ver",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-11T19:26:11+0000",
    "permalink": "https://www.instagram.com/reel/Dg0ebeugx-h/",
-   "like_count": 136,
+   "like_count": 140,
    "comments_count": 0,
    "insights": {
-    "views": 1574,
-    "reach": 1324,
+    "views": 1607,
+    "reach": 1345,
     "saved": 8,
     "shares": 4,
-    "total_interactions": 151,
-    "ig_reels_avg_watch_time": 6459
+    "total_interactions": 155,
+    "ig_reels_avg_watch_time": 6370
    },
    "spec": "",
    "rates": {
     "share_rate": 0.3,
-    "save_rate": 0.6,
+    "save_rate": 0.59,
     "follow_rate": 0.0
    },
-   "virality": 111.7
+   "virality": 114.1
   },
   {
    "id": "18107904680035214",
@@ -143,12 +193,12 @@
    "like_count": 23,
    "comments_count": 0,
    "insights": {
-    "views": 327,
-    "reach": 234,
+    "views": 328,
+    "reach": 235,
     "saved": 0,
     "shares": 0,
     "total_interactions": 23,
-    "ig_reels_avg_watch_time": 10830
+    "ig_reels_avg_watch_time": 10790
    },
    "spec": "",
    "rates": {
@@ -682,7 +732,7 @@
    "comments_count": 0,
    "insights": {
     "views": 49,
-    "reach": 22,
+    "reach": 23,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
@@ -960,12 +1010,12 @@
    "like_count": 122,
    "comments_count": 0,
    "insights": {
-    "views": 936,
+    "views": 937,
     "reach": 778,
     "saved": 14,
     "shares": 4,
     "total_interactions": 144,
-    "ig_reels_avg_watch_time": 11805
+    "ig_reels_avg_watch_time": 11792
    },
    "spec": "",
    "rates": {
@@ -974,56 +1024,6 @@
     "follow_rate": 0.0
    },
    "virality": 110.4
-  },
-  {
-   "id": "18108049553367316",
-   "caption": "The Missing Stickers (tender)\nNo scolding. No punishment. Just a story. 💛\nHow on",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-07T10:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DfWxI9eT0XP/",
-   "like_count": 12,
-   "comments_count": 1,
-   "insights": {
-    "views": 374,
-    "reach": 229,
-    "saved": 0,
-    "shares": 2,
-    "total_interactions": 15,
-    "ig_reels_avg_watch_time": 6521
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.87,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 17.2
-  },
-  {
-   "id": "18185609014421954",
-   "caption": "Salary Paid in Hugs (emotional)\n“We don’t want to go to the next grade and be in",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-06T10:00:06+0000",
-   "permalink": "https://www.instagram.com/reel/DfZV5y2zz6D/",
-   "like_count": 27,
-   "comments_count": 1,
-   "insights": {
-    "views": 420,
-    "reach": 308,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 28,
-    "ig_reels_avg_watch_time": 7763
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.0,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 19.2
   }
  ]
 }
