@@ -433,3 +433,48 @@ Run after D, E and F. It adds the two searches checked today without dropping "I
 ### 5. Gift-season promotional text (App Store, ≤170, swap in until 31 Dec)
 `Giving a book this Christmas? Paperbacks of The Indian Cyclist and The Unforgotten Heroes ship across India; every other title reads in the app.` (144)
 Matches today's blog post /gift-ideas-for-book-lovers-india/ so gift searchers who tap the iOS button see the same message.
+
+## 2026-12-13 (afternoon run): Play files kids' apps by age/grade, we are "books to read together", not a phonics app
+
+### Re-check (13 Dec 2026, 14:50 IST)
+- **Play:** unchanged (last updated 7 Oct 2025, 500+ downloads).
+- **App Store:** unchanged (v1.0.3, subtitle "Where readers feel the ink"; release notes still list "Add to Cart"). The 5 Dec rewrite is still job one.
+
+### What wins Play India search for parent words (searched today, tied to today's fixes on the reading-habit and books-by-age posts)
+- **"kids reading app india":** learn-to-read apps own it: Read Along by Google, Learn to Read - Duolingo ABC, Khan Academy Kids,
+  Superfonik, plus Epic. These teach phonics; none sells books by Indian authors. We should not try to look like a phonics app.
+- **"story books for kids by age":** Little Stories, Bedtime Books Stories For Kids, English Stories Kids - Offline, Epic, Kidly.
+  Several put a grade or age in the app name ("Grade 1 Reading For Kids", "3rd Grade Reading App For Kids").
+- **"read aloud books for kids":** Vooks, Novel Effect, ReadingBuddy, Readmio: all built around a parent (or the app) reading aloud.
+- Takeaway: parents search by **age** and by **reading together**. Our listing mentions neither, while our blog posts already sort every kids title by age.
+
+### 1. Age-ladder paragraph for the Play full description (paste after the 9 Dec kids paragraph)
+Ages are the ones on our own website pages; recheck each against the in-app book page before pasting.
+```
+Books by age, for parents to read with their children:
+Ages 3-8: 2Min Stories (one story per bedtime). Ages 4-10: Hello, Am Nisha. Ages 5-10: Where Are My Boots?
+Ages 4-12: The Jungle Grace. Ages 6-14: Journey of Chandrayaan-3. Read together at any age: RAMAYANA.
+Class 6 and up: The Unforgotten Heroes. Teens: The Rise of Sun's Grove.
+```
+(~390 characters. Adds "by age", "ages", "read with their children" without a keyword list.)
+
+### 2. "Read together" line for the App Store promotional text (≤170) and Play description line 1
+`Short books to read aloud with your child, sorted by age 3 to teen, by Indian authors. Preview a chapter before you buy.` (119)
+Use only if every book has a preview in the app (the 5 Dec rewrite assumes it does). Do not say "free books".
+
+### 3. Screenshot set + Custom Product Page "Books by age" (App Store Connect -> Custom Product Pages; Play: custom store listing)
+For the blog posts /best-childrens-books-india-by-age-2026/ and /reading-habit-children-india-guide-2026/, whose iOS buttons can point to this page's URL.
+1. `Books for every age, 3 to teen` (library filtered to kids' titles)
+2. `Ages 3-8: a story per bedtime` (2Min Stories reader screen)
+3. `Read it aloud together` (Where Are My Boots? or The Jungle Grace page, illustration visible)
+4. `Ages 6-14: India's Moon mission` (Journey of Chandrayaan-3)
+5. `Class 6+: Netaji, Gandhi, Nehru` (The Unforgotten Heroes; swap in from 15 Jan for Republic Day)
+Promotional text for the page: the line in item 2.
+
+### 4. Short description variant H for the Store listing experiment (78/80)
+`Kids' books by age and eBooks by Indian authors. Read aloud with your child.`
+Run after variant G. It tests the age + read-aloud wording against D's "bedtime stories" wording.
+
+### 5. iOS "What's new": replace the launch notes on the next build
+Live notes still read "Add to Cart, Read Purchased Books". The next build's notes should describe reading, not a cart, e.g.
+`Books now sorted by age for young readers. Faster reader and smoother page turns. Bug fixes.` Use only the parts that are true for that build.
