@@ -478,3 +478,50 @@ Run after variant G. It tests the age + read-aloud wording against D's "bedtime 
 ### 5. iOS "What's new": replace the launch notes on the next build
 Live notes still read "Add to Cart, Read Purchased Books". The next build's notes should describe reading, not a cart, e.g.
 `Books now sorted by age for young readers. Faster reader and smoother page turns. Bug fixes.` Use only the parts that are true for that build.
+
+## 2026-12-14 (afternoon run): "Hanuman" is an open book slot on Play, iOS keyword swap, a Ram Navami to Hanuman Jayanti event
+
+### Re-check (14 Dec 2026, 14:55 IST)
+- **Play:** unchanged (title "Pen a Story", description still says "It is a e-Publishing house", last updated 7 Oct 2025, 500+ downloads).
+- **App Store:** unchanged (subtitle "Where readers feel the ink"; description is still the v1.0.3 release notes with "Add to Cart"). The 5 Dec rewrite is still job one.
+
+### What wins Play India search for Hanuman / Ramayana words (searched today, tied to today's post /hanuman-stories-for-kids/)
+- **"hanuman stories for kids":** top 10 = Hanuman Stories Game, Hanuman Stories & Wallpaper, Hanuman Chalisa for Kids, Ramayan: Hanuman & Vanara Sena,
+  Hanuman Adventure: Ramayan Game, Hanuman Ansh (Chalisa / Bajrangbali Run), Sunderkand/Jaap, Shri Hanuman Chalisa & Katha.
+  Games, wallpapers and chant apps. **Not one is a book written to be read.**
+- **"ramayana book english":** Ramayan Katha Hindi & English, Valmiki Ramayan Hindi English, Ramayana Book One (english), several Valmiki apps,
+  Ramayanam by Chaganti Garu. Searchers want an English Ramayana; every result is a scripture/translation app, none a modern retelling by a named author.
+- **"mythology ebooks":** Mythology Book, Mythology Books Offline, Hindu Mythology Books, Egyptian Mythology Books, then general readers (Kobo, Gutenberg).
+- Others seen: Lipi Epics: Mahabharat Ramayan (1L+, "anime videos, audio stories & brain games"), Vedify (10+, gamified lessons), Datu (1K+, bedtime stories).
+- Takeaway: on Play, "Hanuman" and "Ramayana in English" searchers only find games and chant apps. A plain sentence naming Hanuman and an English retelling
+  in our description can put us in those results without a keyword list.
+
+### 1. Hanuman paragraph for the Play full description (paste right after the Ramayana line of the 5 Dec rewrite)
+Chapter names are the ones on /ramayana/; recheck against the in-app book before pasting.
+```
+Hanuman stories for children, in English: RAMAYANA by Vamsi Krishna Dasari retells Rama's journey in 13 short,
+illustrated chapters, including "Hanuman, the Great Friend" and "Journey to Lanka". A modern English retelling to read
+with your child or on their own, not a chant or a game.
+```
+(~300 characters. Adds "Hanuman stories", "for children", "in English", "retelling" once each.)
+
+### 2. App Store keyword field v4 (97/100; use from 1 Jan, when the New Year "goal" word stops earning)
+- **Keywords:** `stories,kids,children,ramayana,ramayan,mythology,bedtime,authors,romance,novel,habit,teen,hanuman`
+- Change from the 11 Dec v3 line: removed `epic` (the brand word of Epic: Kids' Books, which we can't outrank) and `goal` (seasonal); added `hanuman`.
+
+### 3. Ram Navami to Hanuman Jayanti In-App Event (App Store) / Promotional Content (Play)
+Ram Navami 2027 is Thursday 15 April and Hanuman Jayanti (Chaitra Purnima, North India) is Tuesday 20 April (dates: hindutone.com festival pages).
+Telugu, Tamil and Kannada calendars mark Hanuman Jayanti on other dates, so the text says "Hanuman Jayanti week" without a regional date.
+- **Event name (≤30):** `Ramayana Week: Rama to Hanuman` (30)
+- **Short description (≤50):** `Read Rama's story with your child, 15-20 April` (46)
+- **Long description:** `From Ram Navami to Hanuman Jayanti, read one chapter of RAMAYANA a day with your child: Rama's exile, Sita, and Hanuman's leap to Lanka, retold in simple English with illustrations.`
+- **Badge:** Special Event. **Dates:** 15-20 Apr 2027; submit by 1 April (events can show up to 14 days before start). Never call the book free.
+
+### 4. Short description variant I for the Store listing experiment (78/80)
+`Ramayana and Hanuman stories in English, plus kids' books by Indian authors.`
+Run in March, ahead of the event above. Tests mythology-first wording against variant H's age + read-aloud wording.
+
+### 5. If the Hanuman Chalisa (line-by-line meaning) book is in the app, name it
+The website has a /hanuman-chalisa/ landing page for a "Hanuman Chalisa - line by line meaning and moral wisdom" book, but the store listings never
+mention it, and on Play the Hanuman Chalisa results are all chant/audio apps, not a book that explains the verses. If the eBook is in the app, add one line
+to the Play description: `Hanuman Chalisa with the meaning of every verse in simple English, for children and families.` If it is paperback-only, leave it out.
