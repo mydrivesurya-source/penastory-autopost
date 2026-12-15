@@ -525,3 +525,48 @@ Run in March, ahead of the event above. Tests mythology-first wording against va
 The website has a /hanuman-chalisa/ landing page for a "Hanuman Chalisa - line by line meaning and moral wisdom" book, but the store listings never
 mention it, and on Play the Hanuman Chalisa results are all chant/audio apps, not a book that explains the verses. If the eBook is in the app, add one line
 to the Play description: `Hanuman Chalisa with the meaning of every verse in simple English, for children and families.` If it is paperback-only, leave it out.
+
+## 2026-12-15 (afternoon run): "Ramayana characters" is a games-and-quiz slot on Play, a five-heroes line, a Telugu Play listing
+
+### Re-check (15 Dec 2026, 14:50 IST)
+- **Play:** unchanged (title "Pen a Story", description still ends "It is a e-Publishing house", updated 7 Oct 2025, 500+ downloads, Books & Reference).
+- **App Store:** unchanged (v1.0.3, released 8 Oct 2025; description is still the launch release notes). The 5 Dec rewrite is still job one.
+
+### What wins store search for character / kids-Ramayana words (searched today, tied to today's post /ramayana-characters-for-kids/)
+- **Play India "ramayana characters":** Ramayan Archery (game), Ramayana: Clash of Ram (game), RamaVaani: Ramayana Story, Ramayana Quiz,
+  Shri Ramayana Shlokamaala, Ramayanam by Chaganti Garu, Lipi Epics (1L+), Ramayan: 3D Adventure, Ramayan Story Character Status (10+ downloads),
+  Ramayana University. Games, a quiz, shlokas and a WhatsApp-status app: **no book that introduces the characters**.
+- **Play India "ramayana for kids":** jigsaw puzzles, a 3D action game, a colouring book, hidden-object games, Ramcharitmanas (Hindi), Lipi Epics.
+- **Play India "mythology stories for kids":** God Mythology Stories Offline, Krishna Stories Game, FoxStoria, Gita and Mahabharata For Kids, Bhakti Katha.
+- **App Store India "ramayana kids":** Arya, Pratham Pranam, Chimes, FamzoLearn, Maitri Kids, AwwwKids, Quizzin, Katha Room, Bedtime Hindu Stories.
+  All kids audio/story apps with 0-88 ratings each. A thin field; we are not in it because our name, subtitle and description never say "kids" + "Ramayana" together.
+- **Play India "read books online":** Google Play Books, ReadEra, Kindle, Libby, Wattpad, Audible, GoodNovel, WeRead, Moon+, Inkitt, Kobo.
+  Global giants; not a store keyword worth chasing (we target it on the website instead, see today's /online-books-india-app/ fix).
+
+### 1. "Five heroes" line for the Play full description (paste after the 14 Dec Hanuman paragraph)
+Names and values are the ones on /ramayana/ ("Five heroes. Five lessons for life."); recheck against the in-app book before pasting.
+```
+Meet the Ramayana's heroes: Rama (courage), Sita (dignity), Lakshmana (devotion), Bharata (humility) and Hanuman
+(friendship), with Ravana, Jatayu and the vanaras of Kishkindha. Each chapter ends with a short moral to talk about together.
+```
+(~250 characters. Puts the character names people search for ("Sita", "Lakshmana", "Bharata", "Ravana") in the description once each,
+which games and quiz apps own today.)
+
+### 2. Screenshot caption for the values page (add as slot 3 of the 5 Dec Ramayana Custom Product Page set)
+`Five heroes, five lessons: Rama to Hanuman` (41 characters). Use a screenshot of the in-app page that shows the five heroes and their values.
+Every other "ramayana kids" result shows a game or audio player; a reading page with a moral is the difference a parent sees.
+
+### 3. Telugu translation of the Play listing (Play Console -> Store listing -> Manage translations -> Telugu te-IN)
+RAMAYANA was launched at Telugu Sambaralu 2026 and is by a Telugu author; Telugu-language phones see the English listing today.
+The books are in English, so the Telugu text says so. Have a Telugu reader check the wording before saving.
+- **Title (24/30):** `Pen A Story: పిల్లల కథలు`
+- **Short description (69/80):** `ఇంగ్లీష్‌లో రామాయణం, పిల్లల కథలు, భారతీయ రచయితల పుస్తకాలు ఒకే యాప్‌లో`
+  (= "Ramayana in English, children's stories, books by Indian authors, in one app.")
+- **Full description:** translate the first paragraph of the 5 Dec rewrite only, and add one line in English at the end:
+  `Books in this app are in English.` Never call the books free.
+
+### 4. iOS subtitle test for the kids-Ramayana field (only after the 5 Dec subtitle has run 4 weeks)
+- **Subtitle B (27/30):** `Ramayana & stories for kids`
+Apple indexes the subtitle more heavily than the description; the App Store "ramayana kids" results above have 0-88 ratings each,
+so this is a field where a word change can move us. Compare App Store Connect -> App Analytics -> Sources -> App Store Search impressions
+before and after; keep whichever subtitle brings more product page views.
