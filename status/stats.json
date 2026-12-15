@@ -1,28 +1,28 @@
 {
- "at": "2026-12-14T16:12:14.704990Z",
+ "at": "2026-12-15T16:30:59.485280Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 459,
-  "media_count": 290,
+  "media_count": 292,
   "id": "29212945964981930"
  },
  "posts": [
   {
-   "id": "18071449826795335",
-   "caption": "Everyone has an ocean in front of them. An exam. A loss. A fresh start. 🌊\n\nWith ",
+   "id": "18122730862768773",
+   "caption": "Meet Ollie. 🦉\n\nHe’s the wise one in Sunny Meadow. Then he found a bush full of b",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "timestamp": "2026-12-14T14:39:10+0000",
-   "permalink": "https://www.instagram.com/reel/Dg7r-CbgyCq/",
-   "like_count": 3,
+   "timestamp": "2026-12-15T14:00:06+0000",
+   "permalink": "https://www.instagram.com/reel/Dg-MY6WzEMO/",
+   "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 46,
-    "reach": 34,
+    "views": 13,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4654
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 3568
    },
    "spec": "",
    "rates": {
@@ -30,7 +30,57 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 2.0
+   "virality": 1.1
+  },
+  {
+   "id": "18193478308413053",
+   "caption": "The strongest one in every story never needed to prove it. 🙏\n\nReal strength is h",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-15T05:30:07+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9SCxlTMC0/",
+   "like_count": 29,
+   "comments_count": 0,
+   "insights": {
+    "views": 360,
+    "reach": 276,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 31,
+    "ig_reels_avg_watch_time": 5512
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.72,
+    "follow_rate": 0.0
+   },
+   "virality": 22.1
+  },
+  {
+   "id": "18071449826795335",
+   "caption": "Everyone has an ocean in front of them. An exam. A loss. A fresh start. 🌊\n\nWith ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-14T14:39:10+0000",
+   "permalink": "https://www.instagram.com/reel/Dg7r-CbgyCq/",
+   "like_count": 18,
+   "comments_count": 0,
+   "insights": {
+    "views": 150,
+    "reach": 129,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 18,
+    "ig_reels_avg_watch_time": 4981
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 10.5
   },
   {
    "id": "18085390829716142",
@@ -39,15 +89,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-14T14:00:05+0000",
    "permalink": "https://www.instagram.com/reel/Dg7nnJczNTG/",
-   "like_count": 1,
+   "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 16,
-    "reach": 11,
+    "views": 62,
+    "reach": 56,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4477
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 2121
    },
    "spec": "",
    "rates": {
@@ -55,7 +105,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 0.7
+   "virality": 2.6
   },
   {
    "id": "18103079801435735",
@@ -67,12 +117,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 125,
-    "reach": 117,
+    "views": 129,
+    "reach": 119,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 1699
+    "ig_reels_avg_watch_time": 1678
    },
    "spec": "",
    "rates": {
@@ -80,7 +130,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 3.2
+   "virality": 3.3
   },
   {
    "id": "17992754037120748",
@@ -92,12 +142,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 45,
-    "reach": 38,
+    "views": 50,
+    "reach": 40,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3632
+    "ig_reels_avg_watch_time": 3835
    },
    "spec": "",
    "rates": {
@@ -105,7 +155,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 1.4
+   "virality": 1.5
   },
   {
    "id": "18428962756157234",
@@ -117,12 +167,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 118,
-    "reach": 107,
+    "views": 123,
+    "reach": 109,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2234
+    "ig_reels_avg_watch_time": 2336
    },
    "spec": "",
    "rates": {
@@ -142,20 +192,20 @@
    "like_count": 140,
    "comments_count": 0,
    "insights": {
-    "views": 1622,
-    "reach": 1353,
+    "views": 1648,
+    "reach": 1362,
     "saved": 8,
     "shares": 4,
     "total_interactions": 155,
-    "ig_reels_avg_watch_time": 6338
+    "ig_reels_avg_watch_time": 6251
    },
    "spec": "",
    "rates": {
-    "share_rate": 0.3,
+    "share_rate": 0.29,
     "save_rate": 0.59,
     "follow_rate": 0.0
    },
-   "virality": 114.2
+   "virality": 114.5
   },
   {
    "id": "18107904680035214",
@@ -167,7 +217,7 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 80,
+    "views": 82,
     "reach": 46,
     "saved": 0,
     "shares": 0,
@@ -243,12 +293,12 @@
    "like_count": 23,
    "comments_count": 0,
    "insights": {
-    "views": 330,
-    "reach": 236,
+    "views": 332,
+    "reach": 237,
     "saved": 0,
     "shares": 0,
     "total_interactions": 23,
-    "ig_reels_avg_watch_time": 10768
+    "ig_reels_avg_watch_time": 10731
    },
    "spec": "",
    "rates": {
@@ -756,7 +806,7 @@
    "comments_count": 0,
    "insights": {
     "views": 66,
-    "reach": 22,
+    "reach": 23,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -974,56 +1024,6 @@
     "follow_rate": 0.0
    },
    "virality": 13.5
-  },
-  {
-   "id": "18035188904905632",
-   "caption": "POV: Your teacher says she’s installed a camera in your house 👀📹\n“Ma’am, how do ",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-16T15:32:51+0000",
-   "permalink": "https://www.instagram.com/reel/DfzrxhLgbAy/",
-   "like_count": 6,
-   "comments_count": 0,
-   "insights": {
-    "views": 330,
-    "reach": 248,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 4296
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.4,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 9.3
-  },
-  {
-   "id": "18095399558181704",
-   "caption": "Bombay, 1983. No mobile phones, no CCTV. Just one man and his camera.\n\nHear it f",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-11T02:27:11+0000",
-   "permalink": "https://www.instagram.com/reel/DflZ6idNSdD/",
-   "like_count": 40,
-   "comments_count": 11,
-   "insights": {
-    "views": 395,
-    "reach": 286,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 53,
-    "ig_reels_avg_watch_time": 8672
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.35,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 43.5
   }
  ]
 }
