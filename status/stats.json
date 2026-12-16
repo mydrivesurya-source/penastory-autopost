@@ -1,28 +1,28 @@
 {
- "at": "2026-12-15T16:30:59.485280Z",
+ "at": "2026-12-16T16:16:44.823300Z",
  "profile": {
   "username": "pen_a_story",
-  "followers_count": 459,
-  "media_count": 292,
+  "followers_count": 461,
+  "media_count": 294,
   "id": "29212945964981930"
  },
  "posts": [
   {
-   "id": "18122730862768773",
-   "caption": "Meet Ollie. 🦉\n\nHe’s the wise one in Sunny Meadow. Then he found a bush full of b",
+   "id": "17886817179534917",
+   "caption": "10 bedtime stories. 10 little lessons. 📚\n\n1. Being brave\n2. Patience\n3. Sharing\n",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "timestamp": "2026-12-15T14:00:06+0000",
-   "permalink": "https://www.instagram.com/reel/Dg-MY6WzEMO/",
+   "timestamp": "2026-12-16T14:00:08+0000",
+   "permalink": "https://www.instagram.com/reel/DhAxMADTWrC/",
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 13,
-    "reach": 8,
+    "views": 6,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3568
+    "ig_reels_avg_watch_time": 10648
    },
    "spec": "",
    "rates": {
@@ -33,29 +33,79 @@
    "virality": 1.1
   },
   {
+   "id": "18093302393284348",
+   "caption": "40 verses. 40 life lessons. One small book for the days you need strength. 📖\n\nMe",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-16T05:30:05+0000",
+   "permalink": "https://www.instagram.com/reel/Dg_23BTz1rY/",
+   "like_count": 3,
+   "comments_count": 0,
+   "insights": {
+    "views": 14,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 8064
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 1.6
+  },
+  {
+   "id": "18122730862768773",
+   "caption": "Meet Ollie. 🦉\n\nHe’s the wise one in Sunny Meadow. Then he found a bush full of b",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-15T14:00:06+0000",
+   "permalink": "https://www.instagram.com/reel/Dg-MY6WzEMO/",
+   "like_count": 2,
+   "comments_count": 0,
+   "insights": {
+    "views": 38,
+    "reach": 32,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 2071
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 1.4
+  },
+  {
    "id": "18193478308413053",
    "caption": "The strongest one in every story never needed to prove it. 🙏\n\nReal strength is h",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-15T05:30:07+0000",
    "permalink": "https://www.instagram.com/reel/Dg9SCxlTMC0/",
-   "like_count": 29,
+   "like_count": 89,
    "comments_count": 0,
    "insights": {
-    "views": 360,
-    "reach": 276,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 31,
-    "ig_reels_avg_watch_time": 5512
+    "views": 1254,
+    "reach": 1074,
+    "saved": 7,
+    "shares": 1,
+    "total_interactions": 98,
+    "ig_reels_avg_watch_time": 7122
    },
    "spec": "",
    "rates": {
-    "share_rate": 0.0,
-    "save_rate": 0.72,
+    "share_rate": 0.09,
+    "save_rate": 0.65,
     "follow_rate": 0.0
    },
-   "virality": 22.1
+   "virality": 74.0
   },
   {
    "id": "18071449826795335",
@@ -64,15 +114,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-14T14:39:10+0000",
    "permalink": "https://www.instagram.com/reel/Dg7r-CbgyCq/",
-   "like_count": 18,
+   "like_count": 19,
    "comments_count": 0,
    "insights": {
-    "views": 150,
-    "reach": 129,
+    "views": 152,
+    "reach": 131,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 18,
-    "ig_reels_avg_watch_time": 4981
+    "total_interactions": 19,
+    "ig_reels_avg_watch_time": 4922
    },
    "spec": "",
    "rates": {
@@ -80,7 +130,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 10.5
+   "virality": 11.0
   },
   {
    "id": "18085390829716142",
@@ -92,12 +142,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 62,
-    "reach": 56,
+    "views": 64,
+    "reach": 57,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 2121
+    "ig_reels_avg_watch_time": 2138
    },
    "spec": "",
    "rates": {
@@ -117,12 +167,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 129,
-    "reach": 119,
+    "views": 130,
+    "reach": 120,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 1678
+    "ig_reels_avg_watch_time": 1693
    },
    "spec": "",
    "rates": {
@@ -139,15 +189,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-13T05:30:05+0000",
    "permalink": "https://www.instagram.com/reel/Dg4IcHozL4M/",
-   "like_count": 2,
+   "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 50,
-    "reach": 40,
+    "views": 52,
+    "reach": 42,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3835
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 3738
    },
    "spec": "",
    "rates": {
@@ -155,7 +205,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 1.5
+   "virality": 2.0
   },
   {
    "id": "18428962756157234",
@@ -167,12 +217,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 123,
-    "reach": 109,
+    "views": 124,
+    "reach": 110,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2336
+    "ig_reels_avg_watch_time": 2322
    },
    "spec": "",
    "rates": {
@@ -189,15 +239,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-11T19:26:11+0000",
    "permalink": "https://www.instagram.com/reel/Dg0ebeugx-h/",
-   "like_count": 140,
+   "like_count": 141,
    "comments_count": 0,
    "insights": {
-    "views": 1648,
-    "reach": 1362,
+    "views": 1654,
+    "reach": 1364,
     "saved": 8,
     "shares": 4,
-    "total_interactions": 155,
-    "ig_reels_avg_watch_time": 6251
+    "total_interactions": 156,
+    "ig_reels_avg_watch_time": 6275
    },
    "spec": "",
    "rates": {
@@ -205,7 +255,7 @@
     "save_rate": 0.59,
     "follow_rate": 0.0
    },
-   "virality": 114.5
+   "virality": 115.0
   },
   {
    "id": "18107904680035214",
@@ -217,8 +267,8 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 82,
-    "reach": 46,
+    "views": 85,
+    "reach": 47,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -231,7 +281,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 2.3
+   "virality": 2.4
   },
   {
    "id": "17898244407432270",
@@ -703,7 +753,7 @@
    "comments_count": 0,
    "insights": {
     "views": 38,
-    "reach": 21,
+    "reach": 22,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
@@ -832,7 +882,7 @@
    "comments_count": 0,
    "insights": {
     "views": 49,
-    "reach": 23,
+    "reach": 24,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
@@ -974,56 +1024,6 @@
     "follow_rate": 0.0
    },
    "virality": 9.0
-  },
-  {
-   "id": "17937047559143456",
-   "caption": "✨ A PROUD MOMENT FOR THE PEN A STORY FAMILY ✨\nOur author Kanagiri SN Prasad has ",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-18T07:25:24+0000",
-   "permalink": "https://www.instagram.com/reel/Df39qTYAamX/",
-   "like_count": 15,
-   "comments_count": 3,
-   "insights": {
-    "views": 297,
-    "reach": 217,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 20,
-    "ig_reels_avg_watch_time": 6649
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.0,
-    "save_rate": 0.46,
-    "follow_rate": 0.0
-   },
-   "virality": 17.0
-  },
-  {
-   "id": "17978064234169007",
-   "caption": "You’ve chanted it a thousand times… but why exactly 40 verses? 🤔🔥\nEvery verse hi",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-17T16:53:36+0000",
-   "permalink": "https://www.instagram.com/reel/Df2Z2Q5ADNF/",
-   "like_count": 18,
-   "comments_count": 0,
-   "insights": {
-    "views": 153,
-    "reach": 143,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 19,
-    "ig_reels_avg_watch_time": 6773
-   },
-   "spec": "",
-   "rates": {
-    "share_rate": 0.7,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 13.5
   }
  ]
 }
