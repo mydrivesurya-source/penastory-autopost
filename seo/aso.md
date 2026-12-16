@@ -570,3 +570,44 @@ The books are in English, so the Telugu text says so. Have a Telugu reader check
 Apple indexes the subtitle more heavily than the description; the App Store "ramayana kids" results above have 0-88 ratings each,
 so this is a field where a word change can move us. Compare App Store Connect -> App Analytics -> Sources -> App Store Search impressions
 before and after; keep whichever subtitle brings more product page views.
+
+---
+
+## 2026-12-16 (afternoon run): people comparing reading apps, "pay per book, keep it" line, Promoted In-App Purchases on iOS
+
+### Re-check (16 Dec 2026, 14:50 IST)
+- **Play:** unchanged (title "Pen a Story", description starts "Discover, Read stories Like Never Before / Dive into books", updated 7 Oct 2025, no rating shown).
+- **App Store:** unchanged (v1.0.3, released 8 Oct 2025, 0 ratings; description is still the launch release notes, which list "Book Previews, Add to Cart, Read Purchased Books"). The 5 Dec rewrite is still job one.
+
+### What the apps people compare us with say (read today, tied to today's fixes on /kindle-vs-penastory-best-ebook-app-indian-readers/ and /penastory-vs-pratilipi-best-ebook-app-india-2026/)
+- **Kindle (Play, 4.7 from ~49L ratings, updated 30 Nov 2026):** opens "READ ANYTIME, ANYWHERE / On the bus, on your break, in your bed", then "over seven million Kindle eBooks" and "try any eBook before you buy, with a free sample", then Kindle Unlimited (a subscription).
+- **Pratilipi (Play, 4.8 from ~9.9L ratings, updated 4 Dec 2026):** "India's largest digital platform connecting readers and writers in 12 Indian languages", "25 Lakh+ stories ... from 250,000 writers"; its second paragraph reuses Kindle's "on your break, in your bed" line almost word for word. Model: serial stories + Premium subscription.
+- **Play India search "pratilipi":** Pratilipi Comics, Pratilipi FM, Play Books, Wattpad, Kindle, WebNovel, Storytel, Pocket FM, GoodNovel, Inkitt. **"kindle alternative":** Kindle, Kobo, ReadEra, Prestigio, Moon+, Gutenberg readers. **"ebook app india":** Play Books, Kindle, generic EPUB/PDF readers, Kobo.
+  Nobody in these results says "pay once per book, no subscription" or "edited by a publishing house". Both giants win on size; we can't. We can win on "finished, edited books, priced per book, yours to keep".
+- **Rule for us:** don't put "Kindle", "Pratilipi" or "better than ..." in either listing. Google's store-listing guidance says "don't compare your app or game to other apps or games" and "Don't include misleading or irrelevant references to other apps or products" ([Play Console Help](https://support.google.com/googleplay/android-developer/answer/13393723?hl=en)). Catch comparison searchers on the website (the two pages fixed today) and send them to the store with the tracked links.
+
+### 1. "Pay per book, keep it" line for the Play full description (paste as line 2, before the 10 Dec "Complete books" line)
+Our own site pages say books are bought one at a time in the app from ₹49 ("buy once, own forever"). Confirm with the app team that no book is sold by subscription or by chapter before pasting.
+```
+No subscription. Pick a book, read a preview, pay once for that book (from ₹49) and it stays in your library.
+```
+(~110 characters. Says "the app is free, books are priced" honestly, and answers the first question someone leaving a subscription app has.)
+
+### 2. Short description variant J for the Store listing experiment (75/80)
+`Edited books by Indian authors. No subscription: pay per book and keep it.`
+Run after the earlier variants finish. Test against the current winner, not alongside it.
+
+### 3. App Store Promoted In-App Purchases: put RAMAYANA in App Store search (App Store Connect -> In-App Purchases -> Promotional image, then Promote)
+Apple lets an app show up to 20 in-app purchases on its product page; they "can display in search results" and may be featured
+(only non-consumable/subscription purchases appear in search; consumables don't) ([Apple](https://developer.apple.com/app-store/promoting-in-app-purchases/)).
+If each book is sold as its own non-consumable IAP, this lets a search for "Ramayana" show the book itself, not just the app.
+- **Developer step first:** the app must implement `paymentQueue(_:shouldAddStorePayment:for:)` in its `SKPaymentTransactionObserver` (or the StoreKit 2 equivalent), so a tap on the store opens the app and continues the purchase.
+- **Image:** 1024 x 1024 PNG/JPG, not a screenshot: the RAMAYANA cover on a plain background.
+- **Display name (30 max):** `RAMAYANA: Illustrated, English` (30)
+- **Description (45 max):** `Rama's story for young readers, 13 chapters` (43)
+- Next to promote, same pattern: `2Min Stories` (12) / `Short stories you can finish in two minutes` (43), then `The Unseen Curriculum` (21) with a 45-character line taken from its book page.
+If books are consumables or are bought through a web cart instead of IAP, skip this item (it won't work).
+
+### 4. App Store promotional text for "switchers" (≤170; swap in from 1 Jan when the gift-season text comes down)
+`Finished, edited books by Indian authors. No subscription and no coins per chapter: preview, buy the book once, keep it in your library.` (136)
+Promotional text can be changed without a new build, so this can go live the same day.
