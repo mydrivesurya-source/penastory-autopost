@@ -611,3 +611,34 @@ If books are consumables or are bought through a web cart instead of IAP, skip t
 ### 4. App Store promotional text for "switchers" (≤170; swap in from 1 Jan when the gift-season text comes down)
 `Finished, edited books by Indian authors. No subscription and no coins per chapter: preview, buy the book once, keep it in your library.` (136)
 Promotional text can be changed without a new build, so this can go live the same day.
+
+## 2026-12-17 (afternoon run): "moral stories" is how parents search, a romance paragraph that matches the store, iOS keyword v5
+
+### Re-check (17 Dec 2026, 14:50 IST)
+- **Play:** unchanged (title "Pen a Story", og:description "It is a e-Publishing house", updated 7 Oct 2025).
+- **App Store:** unchanged (v1.0.3, launch release notes as description, no ratings shown). The 5 Dec rewrite is still job one.
+
+### What wins store search for kids' value-story words (searched today, tied to today's post /kindness-stories-for-kids/)
+- The kids' story apps that surface for "moral stories for kids" put the phrase in the **app name** itself, e.g. "Hindi Kahaniya Gyan Ki- Moral Stories For Kids" ([App Store](https://apps.apple.com/in/app/hindi-kahaniya-gyan-ki-moral-stories-for-kids/id1206360841)); Story Duuniyaa ([App Store](https://apps.apple.com/in/app/story-duuniyaa/id1632069104)) also shows up. These are story-collection/audio apps, not a publisher of named-author books.
+- Neither Pen A Story listing contains "moral", "values" or "kindness" anywhere, although our store pages say RAMAYANA's 13 chapters "each end with a simple moral" and Hello Am Nisha is about a girl who "spreads kindness". That is the gap.
+
+### 1. "Stories with a moral" paragraph for the Play full description (paste after the 15 Dec "Five heroes" line)
+```
+Stories with a moral, by real authors. RAMAYANA tells Rama's story in 13 short illustrated chapters, each ending with a simple moral to talk about together. Hello Am Nisha follows a little girl who spreads kindness wherever she goes. 2 Minute Stories has short tales for ages 3-8 that fit into bedtime.
+```
+(All three claims are taken from the book pages on penastory.com, checked today. Play indexes the full description, so "moral" and "kindness" start counting the day this goes live.)
+
+### 2. App Store keyword field v5 (97/100; replaces v4 from 14 Dec, use from February)
+`stories,kids,children,ramayana,ramayan,mythology,bedtime,authors,romance,novel,moral,teen,hanuman`
+Swap: `habit` out (the New Year habit window ends in January; it lives on in the description), `moral` in. Apple combines keywords across the name, subtitle and keyword field, so don't repeat words already in the app name or subtitle; check App Store Connect search impressions 4 weeks after the swap.
+
+### 3. Correction for the romance line of the 5 Dec rewrite (Play description, "Romance:" bullet)
+The website store's Romance category lists **Four Hearts, One Story** and **Secret Folder** (checked today). The 5 Dec draft named The Secret to Love That Lasts there; it is not in that category. Paste this instead:
+```
+• Romance: Four Hearts, One Story (friendship, silent love and sacrifice) and Secret Folder (a young politician and a fearless journalist on opposite sides of the same truth)
+```
+Descriptions taken from each book's store page. This matches today's site fix on /indian-romance-story-app/, so a reader who clicks from Google sees the same two books on the store page.
+
+### 4. Screenshot caption for the kids set (slot 2 of the 13 Dec "Books by age" set, or the 5 Dec main set)
+`Every RAMAYANA chapter ends with a moral to talk about` (51)
+Image: the last page of a RAMAYANA chapter showing its moral line, with the cover small in the corner. A parent searching "moral stories" sees the reason in the first two screenshots, without opening the description.
