@@ -642,3 +642,37 @@ Descriptions taken from each book's store page. This matches today's site fix on
 ### 4. Screenshot caption for the kids set (slot 2 of the 13 Dec "Books by age" set, or the 5 Dec main set)
 `Every RAMAYANA chapter ends with a moral to talk about` (51)
 Image: the last page of a RAMAYANA chapter showing its moral line, with the cover small in the corner. A parent searching "moral stories" sees the reason in the first two screenshots, without opening the description.
+
+## 2026-12-18 (afternoon run): mystery readers are sold coins and weekly passes, a suspense paragraph, a students paragraph, version gap
+
+### Re-check (18 Dec 2026, 14:55 IST)
+- **Play:** title "Pen a Story", short description "It is a e-Publishing house", updated 7 Oct 2025, 500+ downloads, no rating shown. "What's new" now reads "Pen A Story - Version 1.0.5".
+- **App Store:** v1.0.3 (8 Oct 2025), subtitle "Where readers feel the ink", not enough ratings to show; description area is still the launch release note. The 5 Dec rewrite is still job one.
+
+### What mystery/thriller apps sell (read today, tied to today's fix on /best-thriller-ebook-app-india/)
+- **BookTok: Mystery Crime Novels** ([App Store](https://apps.apple.com/us/app/-/id6748603748)): pitches daily new chapters; in-app purchases are coin packs plus a Weekly VIP ($6.99) and Annual VIP ($69.99).
+- **Scream: Suspense & Romance** ([App Store](https://apps.apple.com/us/app/-/id1555324728)): "daily-released chapters", coin packs from $0.99 to $24.99, coins also earned through daily logins.
+- Both sell the *chapter* and the *habit loop*. Neither listing names an author. Pen A Story sells whole books by named Indian authors, and neither of our listings uses the words "mystery", "suspense" or "thriller" except in one genre list (5 Dec draft). That is the opening for a reader tired of coin-locked chapters.
+
+### 1. "Mystery and suspense" paragraph for the Play full description (paste after the 17 Dec "Stories with a moral" paragraph)
+```
+Mystery and suspense, start to finish. Perfume by Bhadrinath Pulagam is a story of mystery, love and sacrifice, where a secret perfume holds a dark past. Secret Folder by Siva S Paluri puts a young politician and a fearless journalist on opposite sides of the same truth. Winternight is a mystery for young readers, set on the darkest night of the year. Whole books, no chapters locked behind coins.
+```
+(Book lines taken from each book's page on penastory.com today. "No chapters locked behind coins" is safe only if the app sells each book as one purchase; Surya to confirm before pasting. It names no competitor, in line with Play's metadata policy.)
+
+### 2. "For students" paragraph for the Play full description
+```
+For students and young professionals: short self-help books you can finish in a week of commutes. Limitless on confidence and habits, Love Life and Work on balancing study, work and relationships, Minimalist Living on clearing your space and your schedule.
+```
+(Descriptions condensed from the three store pages. Matches today's fix on /best-ebook-app-for-students-india/, so a student who clicks through from Google lands on a store page naming the same three books.)
+
+### 3. Screenshot caption for the adult set (replaces slot 3 of the 10 Dec commute set when a suspense screenshot is ready)
+`Whole mystery novels by Indian authors` (38)
+Image: Perfume and Secret Folder covers side by side, with the first page of Perfume open beneath. Says "whole book" and "Indian author" in one look, the two things coin-chapter apps can't.
+
+### 4. Release notes for the next iOS build (fixes the version gap)
+Play is on 1.0.5; iOS is still on 1.0.3 with the launch note doing the work of a description. When 1.0.5 ships on iOS, use the "What's New" text to say what a reader gets, not that the app launched:
+```
+New books to read: Perfume, Secret Folder and Winternight for mystery fans, RAMAYANA in 13 illustrated chapters for families, and self-help titles like Limitless. Faster reading and bug fixes.
+```
+(Only include "Faster reading and bug fixes" if the build actually has them. Book list matches the website store today.) A fresh version also refreshes the "Updated" date on the listing, which shoppers read as a sign the app is alive.
