@@ -676,3 +676,37 @@ Play is on 1.0.5; iOS is still on 1.0.3 with the launch note doing the work of a
 New books to read: Perfume, Secret Folder and Winternight for mystery fans, RAMAYANA in 13 illustrated chapters for families, and self-help titles like Limitless. Faster reading and bug fixes.
 ```
 (Only include "Faster reading and bug fixes" if the build actually has them. Book list matches the website store today.) A fresh version also refreshes the "Updated" date on the listing, which shoppers read as a sign the app is alive.
+
+## 2026-12-19 (afternoon run): "digital library" searchers meet free government apps, no-ads is now provable, Education as second category, World Book Day event
+
+### Re-check (19 Dec 2026, 14:50 IST)
+- **Play:** unchanged (title "Pen a Story", short description "It is a e-Publishing house", updated 7 Oct 2025, 500+ downloads, rated 3+, Books & Reference / Family, "What's new" Version 1.0.5). New detail read today: the listing shows **no "Contains ads" label**, and Data safety says **"Committed to follow the Play Families policy"** and "No data shared with third parties".
+- **App Store:** unchanged (v1.0.3, subtitle "Where readers feel the ink", category Books, 4+, in-app purchases). Description is still the launch note and still says "Add to Cart". The 5 Dec rewrite is still job one.
+
+### What the "digital library" apps say (read today, tied to today's fix on /digital-library-india/)
+- **Rashtriya e-Pustakalaya** (National Book Trust; [App Store](https://apps.apple.com/in/app/rashtriya-e-pustakalaya/id6475687147)): free, no in-app purchases, category **Education**, 4+, 3.9 from 93 ratings. Pitches non-academic books for children and adolescents in 23 languages.
+- **National Digital Library India** (IIT Kharagpur; [App Store](https://apps.apple.com/us/app/id6749219272)): subtitle "One Library All of India", category **Education**, free; pitches exam preparation and research.
+- **BitRead Books** ([Play](https://play.google.com/store/apps/details?id=com.bitreadapp)): short description "Read Free Ebooks & Audiobooks, translate 130+ languages & AI book summaries", 10K+ downloads, **Contains ads**.
+- Takeaway: a parent searching "digital library" or "kids e-library" finds free government apps first. We can't beat "free", and must not say books are free. What we can say that they don't: new books by named, living Indian authors, edited and illustrated, with no ads. Both government apps sit in Education; we sit only in Books.
+
+### 1. "No ads, made for families" line for the Play full description (paste as the last line of the 9 Dec kids paragraph)
+```
+No ads anywhere in the app, so a child reading on your phone sees the story and nothing else.
+```
+(Safe now: Play shows no "Contains ads" label and the listing says it follows the Play Families policy. This also settles the 7 Dec note asking Surya to check for ads; "no ads between pages" in that draft can stay. Remove this line if ads are ever added.)
+
+### 2. "Not a free archive, a publisher" paragraph for the Play full description and the App Store description (after the age-ladder paragraph)
+```
+Pen A Story is a publishing house, not an archive. Every book in the app is a finished, edited book by a named Indian author: RAMAYANA retold in 13 illustrated chapters, 2Min Stories for a quick bedtime read, Camera on His Shoulder, Four Hearts One Story and more. Read a preview, buy the book you want, and it stays on your account.
+```
+(Speaks to the reader who arrives from "digital library" or "e-library" searches and has already seen the free government apps. Names no other app, per Play's metadata policy. Book names checked against the website store and blog rules today.)
+
+### 3. App Store secondary category: Education (App Store Connect -> App Information -> Category -> Secondary)
+Keep **Books** as primary. Add **Education** as secondary. Both government library apps that parents and teachers find for "digital library" / "e-library" are filed in Education, and our kids' titles (RAMAYANA with a moral per chapter, Hello Am Nisha, Journey of Chandrayaan-3, the word-search and drawing books) fit there honestly. A secondary category costs nothing and adds us to Education browse lists. No review needed beyond the next submission. (Don't switch the primary: Books is where adult readers browse.)
+
+### 4. World Book Day In-App Event (App Store) / Promotional Content (Play), 16-23 April 2027
+- **Event name (≤30):** `World Book Day: Indian Authors` (30)
+- **Short description (≤50):** `A week of books by Indian writers, for every age` (49)
+- **Long description (≤120):** `For World Book Day on 23 April, we put our Indian authors up front: RAMAYANA for families, 2Min Stories, and new reads.` (118)
+- **Badge:** Special Event. **Image:** three covers (RAMAYANA, 2Min Stories, Four Hearts One Story) on the brand red.
+- Why: the 23 April lists ("8 apps every reader in India should know", [Free Press Journal, 2026](https://www.freepressjournal.in/tech/world-book-day-2026-8-book-apps-every-reader-in-india-should-know-about)) named Goodreads, Kindle, Storytel, StoryGraph, Pratilipi, Bookly, Play Books and Matrubharti, and no Indian publisher's own app. Running the event (and pitching that writer with the event link in early April) gives the press something new to name. Run it after the Republic Day (12 Dec) and Ram Navami to Hanuman Jayanti (14 Dec) events; check the dates don't overlap.
