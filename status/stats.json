@@ -1,12 +1,37 @@
 {
- "at": "2026-12-19T16:13:46.144911Z",
+ "at": "2026-12-20T16:16:00.883826Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 464,
-  "media_count": 296,
+  "media_count": 297,
   "id": "29212945964981930"
  },
  "posts": [
+  {
+   "id": "18122451031806352",
+   "caption": "Miles apart, same story every night. 🌙\nTag someone who reads to you from far awa",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-20T05:05:25+0000",
+   "permalink": "https://www.instagram.com/reel/DhKHDAGgt0y/",
+   "like_count": 4,
+   "comments_count": 0,
+   "insights": {
+    "views": 160,
+    "reach": 122,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5271
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 3.6
+  },
   {
    "id": "17997541314069228",
    "caption": "When darkness rises, the verses become light. 🔥🙏\n\nHe opened the scripture, faced",
@@ -17,20 +42,20 @@
    "like_count": 131,
    "comments_count": 0,
    "insights": {
-    "views": 1363,
-    "reach": 1318,
+    "views": 1414,
+    "reach": 1347,
     "saved": 9,
     "shares": 4,
     "total_interactions": 145,
-    "ig_reels_avg_watch_time": 5115
+    "ig_reels_avg_watch_time": 5042
    },
    "spec": "",
    "rates": {
     "share_rate": 0.3,
-    "save_rate": 0.68,
+    "save_rate": 0.67,
     "follow_rate": 0.0
    },
-   "virality": 109.1
+   "virality": 109.6
   },
   {
    "id": "18085280477737611",
@@ -39,15 +64,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-17T05:30:06+0000",
    "permalink": "https://www.instagram.com/reel/DhCbkNxz_8r/",
-   "like_count": 162,
+   "like_count": 163,
    "comments_count": 0,
    "insights": {
-    "views": 1548,
-    "reach": 1312,
+    "views": 1553,
+    "reach": 1318,
     "saved": 7,
     "shares": 1,
-    "total_interactions": 170,
-    "ig_reels_avg_watch_time": 5316
+    "total_interactions": 171,
+    "ig_reels_avg_watch_time": 5314
    },
    "spec": "",
    "rates": {
@@ -55,7 +80,7 @@
     "save_rate": 0.53,
     "follow_rate": 0.0
    },
-   "virality": 113.5
+   "virality": 114.0
   },
   {
    "id": "17886817179534917",
@@ -67,12 +92,12 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 64,
-    "reach": 61,
+    "views": 66,
+    "reach": 63,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 2484
+    "ig_reels_avg_watch_time": 2399
    },
    "spec": "",
    "rates": {
@@ -80,7 +105,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 2.1
+   "virality": 2.2
   },
   {
    "id": "18093302393284348",
@@ -92,12 +117,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 22,
-    "reach": 14,
+    "views": 23,
+    "reach": 15,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5848
+    "ig_reels_avg_watch_time": 5741
    },
    "spec": "",
    "rates": {
@@ -117,12 +142,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 44,
-    "reach": 36,
+    "views": 47,
+    "reach": 38,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2117
+    "ig_reels_avg_watch_time": 2076
    },
    "spec": "",
    "rates": {
@@ -130,7 +155,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 1.4
+   "virality": 1.5
   },
   {
    "id": "18193478308413053",
@@ -142,12 +167,12 @@
    "like_count": 90,
    "comments_count": 0,
    "insights": {
-    "views": 1256,
-    "reach": 1076,
+    "views": 1257,
+    "reach": 1077,
     "saved": 7,
     "shares": 1,
     "total_interactions": 99,
-    "ig_reels_avg_watch_time": 7120
+    "ig_reels_avg_watch_time": 7115
    },
    "spec": "",
    "rates": {
@@ -167,12 +192,12 @@
    "like_count": 19,
    "comments_count": 0,
    "insights": {
-    "views": 154,
-    "reach": 133,
+    "views": 159,
+    "reach": 136,
     "saved": 0,
     "shares": 0,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 4852
+    "ig_reels_avg_watch_time": 4859
    },
    "spec": "",
    "rates": {
@@ -180,7 +205,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 11.0
+   "virality": 11.1
   },
   {
    "id": "18085390829716142",
@@ -267,12 +292,12 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 126,
-    "reach": 112,
+    "views": 128,
+    "reach": 113,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2406
+    "ig_reels_avg_watch_time": 2396
    },
    "spec": "",
    "rates": {
@@ -292,12 +317,12 @@
    "like_count": 141,
    "comments_count": 0,
    "insights": {
-    "views": 1658,
-    "reach": 1364,
+    "views": 1661,
+    "reach": 1366,
     "saved": 8,
     "shares": 4,
     "total_interactions": 156,
-    "ig_reels_avg_watch_time": 6264
+    "ig_reels_avg_watch_time": 6253
    },
    "spec": "",
    "rates": {
@@ -393,12 +418,12 @@
    "like_count": 23,
    "comments_count": 0,
    "insights": {
-    "views": 332,
+    "views": 334,
     "reach": 237,
     "saved": 0,
     "shares": 0,
     "total_interactions": 23,
-    "ig_reels_avg_watch_time": 10731
+    "ig_reels_avg_watch_time": 10669
    },
    "spec": "",
    "rates": {
@@ -418,12 +443,12 @@
    "like_count": 7,
    "comments_count": 1,
    "insights": {
-    "views": 132,
+    "views": 133,
     "reach": 98,
     "saved": 0,
     "shares": 6,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 6603
+    "ig_reels_avg_watch_time": 6661
    },
    "spec": "",
    "rates": {
@@ -443,7 +468,7 @@
    "like_count": 6,
    "comments_count": 0,
    "insights": {
-    "views": 210,
+    "views": 211,
     "reach": 116,
     "saved": 0,
     "shares": 0,
@@ -469,16 +494,16 @@
    "like_count": 13,
    "comments_count": 7,
    "insights": {
-    "views": 282,
-    "reach": 202,
+    "views": 285,
+    "reach": 203,
     "saved": 0,
     "shares": 24,
     "total_interactions": 44,
-    "ig_reels_avg_watch_time": 7334
+    "ig_reels_avg_watch_time": 7259
    },
    "spec": "",
    "rates": {
-    "share_rate": 11.88,
+    "share_rate": 11.82,
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
@@ -494,12 +519,12 @@
    "like_count": 37,
    "comments_count": 2,
    "insights": {
-    "views": 1008,
+    "views": 1010,
     "reach": 576,
     "saved": 0,
     "shares": 2,
     "total_interactions": 41,
-    "ig_reels_avg_watch_time": 6406
+    "ig_reels_avg_watch_time": 6390
    },
    "spec": "",
    "rates": {
@@ -997,32 +1022,6 @@
     "follow_rate": 0.0
    },
    "virality": 1.9
-  },
-  {
-   "id": "18111858848355169",
-   "caption": "Platform No. 3 · Episode 1 🚉\n\nSecunderabad station. రాత్రి 9 గంటలు. Meera, 27, V",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-20T07:37:38+0000",
-   "permalink": "https://www.instagram.com/p/Df9IrYIFcYu/",
-   "like_count": 5,
-   "comments_count": 0,
-   "insights": {
-    "views": 73,
-    "reach": 34,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "follows": 0,
-    "profile_visits": 1
-   },
-   "spec": "2026-11-20-1300-serial-platform3-ep01.json",
-   "rates": {
-    "share_rate": 0.0,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 3.2
   }
  ]
 }
