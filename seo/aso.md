@@ -710,3 +710,37 @@ Keep **Books** as primary. Add **Education** as secondary. Both government libra
 - **Long description (≤120):** `For World Book Day on 23 April, we put our Indian authors up front: RAMAYANA for families, 2Min Stories, and new reads.` (118)
 - **Badge:** Special Event. **Image:** three covers (RAMAYANA, 2Min Stories, Four Hearts One Story) on the brand red.
 - Why: the 23 April lists ("8 apps every reader in India should know", [Free Press Journal, 2026](https://www.freepressjournal.in/tech/world-book-day-2026-8-book-apps-every-reader-in-india-should-know-about)) named Goodreads, Kindle, Storytel, StoryGraph, Pratilipi, Bookly, Play Books and Matrubharti, and no Indian publisher's own app. Running the event (and pitching that writer with the event link in early April) gives the press something new to name. Run it after the Republic Day (12 Dec) and Ram Navami to Hanuman Jayanti (14 Dec) events; check the dates don't overlap.
+
+## 2026-12-20 (afternoon run): kids' comic apps sell heroes by name, an adventure paragraph, variant K, an adventure screenshot
+
+### Re-check (20 Dec 2026, 14:50 IST)
+- **Play:** unchanged (title "Pen a Story", short description "It is a e-Publishing house", updated 7 Oct 2025, 500+ downloads, Version 1.0.5).
+- **App Store:** unchanged (v1.0.3, subtitle "Where readers feel the ink"). The 5 Dec rewrite is still job one.
+
+### What India's kids' story apps say (read today, tied to today's post /courage-stories-for-kids/ and today's fix on /best-indian-childrens-adventure-books-2026/)
+- **ACK Comics** (Amar Chitra Katha; [App Store](https://apps.apple.com/in/app/ack-comics/id633372668)): Books, 9+, 4.1 from 342 ratings. First lines sell *who is inside*: "India's myths and legends, kings and queens, thinkers and philosophers, explorers and adventurers". Second paragraph states the model plainly: buy single titles or subscribe.
+- **Tinkle Comics** (same publisher; [App Store](https://apps.apple.com/in/app/tinkle-comics/id1451712144)): Books, 4+, 4.1 from 244 ratings. Opens by naming characters (Suppandi, Shambu, Tantri the Mantri, WingStar). Both apps waste "What's new" on "Bug fixes and performance improvements".
+- Takeaway: the two biggest Indian kids' story brands lead with named heroes and kinds of adventure, not with the app. Our listing names no adventure title and never uses the words adventure, brave or mystery for children. Parents searching "adventure stories for kids" / "brave stories" in the stores meet comics; a prose adventure line is an open slot.
+
+### 1. "Adventure and courage" paragraph for the Play full description and App Store description (paste after the 18 Dec "Mystery and suspense" paragraph)
+```
+For readers aged 8 and up who want an adventure: The Rise of Sun's Grove (action and comedy by Surya Teja), A Journey of Chandrayaan 3 (India's moon mission as a story), The Jungle Grace (wildlife and the forest) and Winternight (a mystery that keeps you guessing). And for courage, RAMAYANA: Jatayu, Hanuman and Sita, retold in short chapters.
+```
+(All five titles are on the penastory.com eBook store today; Surya: confirm each is live in the app before pasting, and drop any that isn't. Words "adventure", "courage", "mystery", "moon mission", "jungle" are not in the listing yet.)
+
+### 2. Short description variant K for the Store listing experiment (73/80)
+```
+Brave heroes, space, jungle & mystery: adventure eBooks by Indian authors
+```
+Run after J. Tests an adventure-first promise (what ACK/Tinkle lead with) against the age/bedtime and mythology wordings of D, H and I. Keep the winner on Play only if store listing visitors to installs improves.
+
+### 3. Screenshot caption for an adventure screenshot (kids set, slot 4; image: the Chandrayaan 3 and Jungle Grace covers side by side, or an inside page)
+- Headline (≤30): `Adventures for ages 8+` (22)
+- Sub-line: `By Indian authors. Moon missions, jungles, mysteries.` (52)
+(Uses the same layout as the 13 Dec "Books by age" set. No ratings, numbers or quotes on the image.)
+
+### 4. Play "What's new" for the next Android release (≤500; Play shows it under the version)
+```
+New in the app: adventure eBooks for ages 8+, including A Journey of Chandrayaan 3 and The Jungle Grace. RAMAYANA now has a moral at the end of each chapter to talk about together. Faster reading and bug fixes.
+```
+(ACK and Tinkle use this space for "bug fixes" only; it's free promotional space on the listing. Edit the first two sentences to whatever the release actually adds; keep only true statements. Check the "moral at the end of each chapter" line against the RAMAYANA eBook before use.)
