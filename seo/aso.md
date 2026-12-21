@@ -744,3 +744,43 @@ Run after J. Tests an adventure-first promise (what ACK/Tinkle lead with) agains
 New in the app: adventure eBooks for ages 8+, including A Journey of Chandrayaan 3 and The Jungle Grace. RAMAYANA now has a moral at the end of each chapter to talk about together. Faster reading and bug fixes.
 ```
 (ACK and Tinkle use this space for "bug fixes" only; it's free promotional space on the listing. Edit the first two sentences to whatever the release actually adds; keep only true statements. Check the "moral at the end of each chapter" line against the RAMAYANA eBook before use.)
+
+## 2026-12-21 (afternoon run): reader apps sell comfort settings, we sell books; a "no e-reader needed" paragraph, variant L, a feature checklist
+
+### Re-check (21 Dec 2026)
+- **Not re-checked today.** This run couldn't open our own Play and App Store pages (page access wasn't approved). Last confirmed state is 20 Dec: Play title "Pen a Story", short description "It is a e-Publishing house"; App Store v1.0.3. If the 5 Dec rewrite hasn't been pasted yet, it is still job one.
+
+### What the "read on your phone" apps say (read today, tied to today's post /how-to-read-books-on-your-phone/)
+- **Classic eReader** ([Play](https://play.google.com/store/apps/details?id=com.bart.ereader)): 10K+ downloads, 4.0. Sells "comfortable reading on phones and tablets", then page curl, night mode, font size, brightness.
+- **Kitab** ([Play](https://play.google.com/store/apps/details?id=com.kitab.reader); stored copy, Oct 2026): 100+ downloads. Short description lists "highlights, bookmarks, search, fonts and themes"; body names light, sepia and dark themes and offline reading.
+- **OpenLeaf** ([Play](https://play.google.com/store/apps/details?id=cc.openleaf.app)): 1K+ downloads, 4.5. Leads with "Zero ads, no subscriptions".
+- **Kobo Books** ([App Store India](https://apps.apple.com/in/app/kobo-books-audiobooks/id301259483); stored copy, Oct 2026): subtitle "Your eBook library, anywhere"; names custom fonts, Night Mode and sync.
+- Takeaway: the three small Play apps are empty readers; you bring your own files. They win on settings. We bring the books. Our copy should say that first, then name only the comfort settings our app really has.
+
+### 1. "No e-reader needed" paragraph for the Play full description and App Store description (paste after the 10 Dec adult paragraph)
+```
+No e-reader needed, and no files to hunt for. The books are already in the app: open Pen A Story on your phone, choose a book by an Indian author and start reading. Four Hearts One Story or Perfume for you, 2Min Stories for the kids at bedtime.
+```
+
+### 2. Reading-comfort line: paste only the parts that are true
+Surya or the developer: open any book in the app and tick what exists, then delete the rest from the line.
+- [ ] change text size  - [ ] dark or night mode  - [ ] brightness inside the reader  - [ ] opens a downloaded book in flight mode  - [ ] reopens at the last page read
+```
+Make it comfortable: change the text size, switch to dark mode, read offline once a book is downloaded, and pick up at the page where you stopped.
+```
+(Several website pages already promise offline reading. If the flight-mode test fails, those pages need correcting too. Any box left unticked is a sensible next feature: every app above names font control.)
+
+### 3. Short description variant L for the Store listing experiment (73/80)
+```
+Read on your phone: whole books by Indian authors, for grown-ups and kids
+```
+Run after K. Tests the "phone, no Kindle" reader against the age, mythology and adventure wordings.
+
+### 4. App Store promotional text for January (127/170; an alternative to the 16 Dec "switchers" text)
+```
+Your phone is already your e-reader. Pick a story by an Indian author, start with ten pages tonight and see where it takes you.
+```
+
+### 5. Screenshot caption for the adult set (21/30)
+`Read 10 pages tonight`
+Image: one hand holding a phone, page 1 of Four Hearts One Story open. Reuses the ten-page idea from the reading-habit posts, so the store and the site say the same thing.
