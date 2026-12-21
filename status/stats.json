@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T16:16:00.883826Z",
+ "at": "2026-12-21T16:10:06.555846Z",
  "profile": {
   "username": "pen_a_story",
   "followers_count": 464,
@@ -7,6 +7,31 @@
   "id": "29212945964981930"
  },
  "posts": [
+  {
+   "id": "18132186607848331",
+   "caption": "Your Ten Tales launch reel is ready to post now. It runs 21 seconds, uses the re",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-21T07:33:42+0000",
+   "permalink": "https://www.instagram.com/reel/DhM83eNA_53/",
+   "like_count": 2,
+   "comments_count": 0,
+   "insights": {
+    "views": 44,
+    "reach": 33,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 2908
+   },
+   "spec": "",
+   "rates": {
+    "share_rate": 0.0,
+    "save_rate": 0.0,
+    "follow_rate": 0.0
+   },
+   "virality": 1.4
+  },
   {
    "id": "18122451031806352",
    "caption": "Miles apart, same story every night. 🌙\nTag someone who reads to you from far awa",
@@ -17,12 +42,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 160,
-    "reach": 122,
+    "views": 166,
+    "reach": 129,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5271
+    "ig_reels_avg_watch_time": 5265
    },
    "spec": "",
    "rates": {
@@ -30,7 +55,7 @@
     "save_rate": 0.0,
     "follow_rate": 0.0
    },
-   "virality": 3.6
+   "virality": 3.7
   },
   {
    "id": "17997541314069228",
@@ -42,12 +67,12 @@
    "like_count": 131,
    "comments_count": 0,
    "insights": {
-    "views": 1414,
-    "reach": 1347,
+    "views": 1418,
+    "reach": 1349,
     "saved": 9,
     "shares": 4,
     "total_interactions": 145,
-    "ig_reels_avg_watch_time": 5042
+    "ig_reels_avg_watch_time": 5046
    },
    "spec": "",
    "rates": {
@@ -55,7 +80,7 @@
     "save_rate": 0.67,
     "follow_rate": 0.0
    },
-   "virality": 109.6
+   "virality": 109.7
   },
   {
    "id": "18085280477737611",
@@ -67,12 +92,12 @@
    "like_count": 163,
    "comments_count": 0,
    "insights": {
-    "views": 1553,
-    "reach": 1318,
+    "views": 1557,
+    "reach": 1322,
     "saved": 7,
     "shares": 1,
     "total_interactions": 171,
-    "ig_reels_avg_watch_time": 5314
+    "ig_reels_avg_watch_time": 5321
    },
    "spec": "",
    "rates": {
@@ -80,7 +105,7 @@
     "save_rate": 0.53,
     "follow_rate": 0.0
    },
-   "virality": 114.0
+   "virality": 114.1
   },
   {
    "id": "17886817179534917",
@@ -92,12 +117,12 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "views": 66,
-    "reach": 63,
+    "views": 68,
+    "reach": 64,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 2399
+    "ig_reels_avg_watch_time": 2452
    },
    "spec": "",
    "rates": {
@@ -122,7 +147,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5741
+    "ig_reels_avg_watch_time": 5500
    },
    "spec": "",
    "rates": {
@@ -167,12 +192,12 @@
    "like_count": 90,
    "comments_count": 0,
    "insights": {
-    "views": 1257,
-    "reach": 1077,
+    "views": 1259,
+    "reach": 1078,
     "saved": 7,
     "shares": 1,
     "total_interactions": 99,
-    "ig_reels_avg_watch_time": 7115
+    "ig_reels_avg_watch_time": 7126
    },
    "spec": "",
    "rates": {
@@ -217,12 +242,12 @@
    "like_count": 4,
    "comments_count": 0,
    "insights": {
-    "views": 69,
-    "reach": 61,
+    "views": 70,
+    "reach": 62,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 2328
+    "ig_reels_avg_watch_time": 2316
    },
    "spec": "",
    "rates": {
@@ -268,7 +293,7 @@
    "comments_count": 0,
    "insights": {
     "views": 52,
-    "reach": 42,
+    "reach": 43,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
@@ -448,7 +473,7 @@
     "saved": 0,
     "shares": 6,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 6661
+    "ig_reels_avg_watch_time": 6613
    },
    "spec": "",
    "rates": {
@@ -524,7 +549,7 @@
     "saved": 0,
     "shares": 2,
     "total_interactions": 41,
-    "ig_reels_avg_watch_time": 6390
+    "ig_reels_avg_watch_time": 6409
    },
    "spec": "",
    "rates": {
@@ -996,32 +1021,6 @@
     "follow_rate": 0.0
    },
    "virality": 3.0
-  },
-  {
-   "id": "18420629080086244",
-   "caption": "\"Just one chapter,\" we said… 😂\n\nRelate అయితే, ఒక reader friend కి send చేయండి 😂\n",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-20T11:07:23+0000",
-   "permalink": "https://www.instagram.com/p/Df9grgXERGy/",
-   "like_count": 3,
-   "comments_count": 0,
-   "insights": {
-    "views": 39,
-    "reach": 18,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "follows": 0,
-    "profile_visits": 0
-   },
-   "spec": "2026-11-20-1630-memes-readers-1.json",
-   "rates": {
-    "share_rate": 0.0,
-    "save_rate": 0.0,
-    "follow_rate": 0.0
-   },
-   "virality": 1.9
   }
  ]
 }
