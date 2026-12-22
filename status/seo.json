@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T09:50:11+05:30",
+ "checked_at": "2026-12-22T14:50:25+05:30",
  "waiting": [
   "seo/posts/2026-12-05-ramayana-for-kids-in-english.md: add WP_USER and WP_APP_PASSWORD secrets",
   "seo/posts/2026-12-07-stories-for-kids-on-train-journeys.md: add WP_USER and WP_APP_PASSWORD secrets",
@@ -52,6 +52,8 @@
   "seo/fixes/2026-12-20-childrens-ebooks-india.json: add WP_USER and WP_APP_PASSWORD secrets",
   "seo/fixes/2026-12-21-best-ebook-apps-india-2026.json: add WP_USER and WP_APP_PASSWORD secrets",
   "seo/fixes/2026-12-21-english-story-books-online-india.json: add WP_USER and WP_APP_PASSWORD secrets",
+  "seo/fixes/2026-12-22-kindle-unlimited-india-review-2026.json: add WP_USER and WP_APP_PASSWORD secrets",
+  "seo/fixes/2026-12-22-marathi-ebooks-online.json: add WP_USER and WP_APP_PASSWORD secrets",
   "seo/linkedin/2026-12-05.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
   "seo/linkedin/2026-12-06.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
   "seo/linkedin/2026-12-07.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
