@@ -784,3 +784,38 @@ Your phone is already your e-reader. Pick a story by an Indian author, start wit
 ### 5. Screenshot caption for the adult set (21/30)
 `Read 10 pages tonight`
 Image: one hand holding a phone, page 1 of Four Hearts One Story open. Reuses the ten-page idea from the reading-habit posts, so the store and the site say the same thing.
+
+## 2026-12-22 (afternoon run): both stores now let one listing win a chosen search word; keyword-matched pages for the four drafts we already have
+
+### Re-check (22 Dec 2026)
+- **Not re-checked today.** Our own Play and App Store pages (and the Blinkist/Headway Play pages) could not be opened in this run: the page-fetch permission timed out. Last confirmed state is still 20 Dec (Play title "Pen a Story", short description "It is a e-Publishing house"; App Store v1.0.3). If the 5 Dec rewrite isn't pasted yet, it is still job one; everything below sits on top of it.
+
+### What changed in the stores (read today)
+- **App Store:** custom product pages can now be given keywords. Apple: "This lets your custom product page appear in search results for those selected keywords, rather than your default product page", and "each keyword combination is unique to a single product page". Up to 70 custom pages; their metadata goes through review, which can be done without an app update ([Apple](https://developer.apple.com/app-store/custom-product-pages)). Phiture (Aug 2025) says keywords are picked from Apple's suggestions, which come from the keyword field of that localization, and that manual entry isn't supported ([Phiture](https://phiture.com/blog/keyword-based-custom-product-pages-cpps-arrive-in-app-store-connect/)). So a word must be in our keyword field before a custom page can claim it.
+- **Google Play:** a custom store listing can target "Users who discover your app on Play using specific search terms" (audience: Search keywords; pick from keywords that already bring traffic, or search new ones). Up to 50 listings. A listing can also have its own URL: `https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&listing=<name>` ([Play Console Help](https://support.google.com/googleplay/android-developer/answer/9867158?hl=en)). Listings aren't auto-translated.
+- Why it matters for us: until now every searcher, whether they typed "ramayana" or "kids stories", saw the same generic first screenshot. We already drafted four themed pages (6, 8, 10, 13 Dec) that were only reachable from blog links. Matching them to search words puts the right first screenshot in front of searchers too.
+
+### 1. Keyword map for the four custom pages (App Store Connect -> Custom Product Pages -> page -> Keywords; Play -> Custom store listings -> Target audience -> Search keywords)
+Each word goes to one page only (Apple requires unique combinations). Words not listed stay with the default page.
+| Custom page (drafted) | App Store keywords (must be in the keyword field v2/v5) | Play search keywords (pick if Play suggests them) |
+|---|---|---|
+| Ramayana for kids (6 Dec) | `ramayana`, `ramayan`, `hanuman` | ramayana for kids, ramayan story, hanuman stories |
+| Mythology for teens (8 Dec) | `mythology`, `epic`, `teen` | indian mythology books, mythology stories |
+| Books by age (13 Dec) | `kids`, `children`, `bedtime`, `moral` | kids stories, bedtime stories, moral stories |
+| Read on the metro (10 Dec) | `novel`, `romance`, `reading` | novels to read, romance stories, reading app |
+Order of work: build the Ramayana page first (it has the strongest book behind it and the clearest search word), check its impressions in App Store Connect after 4 weeks, then add the others. If Play doesn't list a keyword as one that brings traffic, leave that row for Play until it does.
+
+### 2. Play listing URLs for the blog buttons (needs the developer, not listing text)
+Give each Play custom listing a URL name, then add it to the tracked link (referrer stays, so Play Console still shows the source):
+- `&listing=ramayana-kids` on /ramayana/, /ramayana-for-kids-in-english/, the Hanuman and Ramayana-characters posts
+- `&listing=books-by-age` on the kids' story posts (courage, honesty, friendship, kindness, bedtime)
+- `&listing=read-on-the-metro` on /reading-on-your-daily-commute/, /how-to-read-books-on-your-phone/
+Example: `https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&listing=ramayana-kids&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dramayana-for-kids-in-english`
+Only switch a post's link after the listing is live; a `listing=` name that doesn't exist falls back to the main page.
+
+### 3. Fifth custom page: "Own your books" for people comparing with subscriptions (ties to today's fix on /kindle-unlimited-india-review-2026/)
+- **App Store keywords:** add `library` to the keyword field when the next swap happens, then assign `library` + `authors` to this page.
+- **Promotional text (137/170):** `Read a preview, buy the book once, keep it in your library. Finished, edited books by Indian authors, read on the phone you already have.`
+- **Screenshots, in order:** library screen with several bought books -> a book page showing the preview button -> reading screen -> cover grid.
+- **Play custom listing** (`&listing=own-your-books`), short description (61/80): `Buy a book once and keep it. Edited eBooks by Indian authors.` Link it from the Kindle Unlimited and Kindle-vs pages.
+Confirm with the app team that bought books really stay in the library after reinstalling before using "keep it".
