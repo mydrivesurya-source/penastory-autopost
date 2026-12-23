@@ -819,3 +819,41 @@ Only switch a post's link after the listing is live; a `listing=` name that does
 - **Screenshots, in order:** library screen with several bought books -> a book page showing the preview button -> reading screen -> cover grid.
 - **Play custom listing** (`&listing=own-your-books`), short description (61/80): `Buy a book once and keep it. Edited eBooks by Indian authors.` Link it from the Kindle Unlimited and Kindle-vs pages.
 Confirm with the app team that bought books really stay in the library after reinstalling before using "keep it".
+
+## 2026-12-23 (afternoon run): price-searchers on Play meet second-hand paperback shops; a "read tonight, no delivery" line and a sixth custom page for working readers
+
+### Re-check (23 Dec 2026, store pages read directly)
+- **Play:** unchanged. Title "Pen a Story", short description "It is a e-Publishing house", long description opens "Dive into books ." (the word "Dive" is the AI-filler kind we avoid), 500+ downloads, no rating shown, updated 7 Oct 2025, Books & Reference, "What's new" Version 1.0.5.
+- **App Store:** unchanged. v1.0.3 (08/10/2025), Books, 4+, 75.4 MB, "not enough ratings", launch release notes still listing "Add to Cart".
+- None of the drafts from 5-22 Dec has been pasted yet. If only one thing gets done this week: replace the Play short description (5 Dec draft). It is 80 characters and needs no developer.
+
+### What price-searchers see on Play (read today)
+- Searches like "cheap books app India" / "books under 100 app" return used and second-hand paperback marketplaces, not eBook apps: **BookChor** ("Buy | Sell | Donate | Request | Search - Old, Used, Second hand Books in India", 4.2, 10L+ downloads), **Book Bharat** ("Books at lowest prices! Fast delivery, COD & wide selection.", Shopping category), NearBook, BookLal.
+- Their promise is a low price plus delivery and cash on delivery. None of them can say "read it tonight". That is the gap: a reader who wants a cheap book today waits days for a parcel.
+- Self-help searches ("self help books app India") return offline public-domain readers and summary apps (Self Improvement Books offline, Book Summaries: Self-Help). The whole-books-vs-summaries line was drafted on 12 Dec; not repeated here.
+
+### 1. Long-description paragraph for price-conscious readers (paste after the opening paragraph; 236 chars)
+```
+No parcel, no delivery wait, no cash on delivery. Pick a book in the app, read the preview, buy only that book and start reading in a minute. Good for the book you want tonight, on a train, or the night before a long weekend.
+```
+Paste only after confirming in the app that a bought book opens straight away (no email link, no download from the website).
+
+### 2. Play short-description variant M for the listing experiment (61/80)
+```
+Read tonight, no delivery wait. eBooks by Indian authors.
+```
+Run after L. Tests the "instant, no parcel" reader against the age, mythology and phone-reader wordings. Never add "free books": the app is free, books are priced.
+
+### 3. Sixth custom product page: "Books for working people" (fits the 22 and 23 Dec posts on minimalism and work-life balance)
+- **Books to feature (all confirmed 'App eBook' on the site, 22-23 Dec):** Love Life and Work, Minimalist Living, Limitless.
+- **App Store keywords for this page** (add to the keyword field at the next swap, then assign): `self help`, `productivity`, `minimalism`. Leave `mythology`, `kids`, `ramayana`, `romance` with the pages mapped on 22 Dec.
+- **Promotional text (126/170):**
+```
+Short, practical books for busy weeks: work-life balance, a calmer home, a clearer head. Read a chapter on the commute tonight.
+```
+- **Screenshots, in order:** Love Life and Work cover in the reader -> a reading screen mid-chapter -> library with the three books -> cover grid.
+- **Play custom listing:** URL name `&listing=working-readers`; target search keywords "self help books", "productivity books" if Play lists them as traffic-bringing. Link it from /best-books-on-work-life-balance/ and /best-books-on-minimalism-india/ once both posts and the listing are live.
+
+### 4. Screenshot caption for the default set (24/30)
+`No parcel. Read tonight.`
+Image: phone showing a book's page with the buy button, next to a crossed-out delivery-box icon. Pairs with paragraph 1.
