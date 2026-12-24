@@ -857,3 +857,38 @@ Short, practical books for busy weeks: work-life balance, a calmer home, a clear
 ### 4. Screenshot caption for the default set (24/30)
 `No parcel. Read tonight.`
 Image: phone showing a book's page with the buy button, next to a crossed-out delivery-box icon. Pairs with paragraph 1.
+
+## 2026-12-24 (afternoon run): "self confidence books" on Play is offline public-domain readers and summary apps; a confidence paragraph, variant N, Play search words for the working-readers page
+
+### Re-check (24 Dec 2026, store pages read directly)
+- **Play:** unchanged. 500+ downloads, no rating shown, updated 7 Oct 2025, short description still "It is a e-Publishing house".
+- **App Store:** unchanged, v1.0.3.
+- None of the 5-23 Dec drafts is live. Job one is still the 80-character Play short description (5 Dec draft); it needs no developer.
+
+### What confidence searchers see on Play (searched today, tied to today's post /best-books-on-self-confidence/)
+- **"self confidence books"** (Play, India): Self Improvement Books offline (4.3, 1L+; its own description says "All books in this app are public domain books"), Bookey (4.7, 1L+; "30 min key insights" summaries), then single-topic guide apps (Self Confidence Improve Guide, Self-Esteem and Confidence, Total Confidence & Self Esteem). No publisher, no current book, nothing written for Indian readers.
+- **"personality development books"**: Personality Development App, Bookey, Blinkist, Headway, "Think and Grow Rich Book" (a single public-domain title). Same pattern: old texts or summaries.
+- **"indian authors books"**: India Authors Academy (a course for people who want to write, 5K+), Inkitt, Wattpad, GoodNovel, Pratilipi (web fiction), NBTIndia e-Book (3.1, 1K+), Rashtriya e-Pustakalaya. No app sells finished, edited books by Indian writers in that list; it is an open slot for our "Indian authors" wording (already in variants and the keyword field v5 as `authors`).
+- The summaries-vs-whole-books line was drafted on 12 Dec and is not repeated. Today's angle is the reader's problem (self-doubt), not the format.
+
+### 1. Confidence paragraph for the Play full description and App Store description (paste after the 18 Dec "For students and young professionals" paragraph; 274 chars)
+```
+Stuck on self-doubt? Limitless is a self-help eBook about fear, confidence and the daily habits that move you forward. Read the preview in the app, buy it if it speaks to you, and read a chapter a night. Pair it with Love Life and Work when the pressure comes from your job.
+```
+Both books are listed on penastory.com as "App eBook" (Limitless confirmed again today). Don't add an author name or page count until the app team confirms them.
+
+### 2. Play short-description variant N for the listing experiment (75/80)
+```
+Books for self-doubt and confidence. Preview first, buy only what you read.
+```
+Run after M. It tests a problem-first wording against the age, mythology, phone-reader and "read tonight" variants. Not for the default listing: the default must stay broad (kids + mythology + adult).
+
+### 3. Play search keywords for the sixth custom page "Books for working people" (23 Dec draft)
+Add, if Play Console lists them as traffic-bringing: **self confidence books**, **personality development books**, **self improvement books**. The Play results above show these words have no book publisher in them. Leave `self help` / `productivity` / `minimalism` as drafted for the App Store side. Link the page (`&listing=working-readers`) from /best-books-on-self-confidence/ once the post and the listing are live.
+
+### 4. Screenshot caption for the working-readers set (28/30)
+`Self-doubt? Start a book tonight.` is 33 and too long; use:
+```
+Self-doubt? Read it tonight.
+```
+Image: the Limitless cover open on the reading screen, a chapter heading visible.
