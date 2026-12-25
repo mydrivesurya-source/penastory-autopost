@@ -892,3 +892,42 @@ Add, if Play Console lists them as traffic-bringing: **self confidence books**, 
 Self-doubt? Read it tonight.
 ```
 Image: the Limitless cover open on the reading screen, a chapter heading visible.
+
+## 2026-12-25 (afternoon run): New Year searchers on both stores meet trackers, resolution apps and single-title copies; a resolution-shelf paragraph, variant O, an App Store product page test
+
+### Re-check (25 Dec 2026, store pages read directly)
+- **Play:** unchanged. 500+ downloads, no rating shown, updated 7 Oct 2025, short description still "It is a e-Publishing house".
+- **App Store:** unchanged, v1.0.3, title "Pen A Story App".
+- None of the 5-24 Dec drafts is live. Job one is still the 80-character Play short description (5 Dec draft).
+
+### What New Year searchers see (searched today, tied to today's post /books-to-start-the-new-year/)
+- **Play "new year resolution books":** New Year Resolutions: Yearvana, then Google Play Books, ReadEra, PW Books, Epic, Kindle, BookSnap (15-min summaries), Kobo, Bookshelf, eBoox. Readers and a summary app; no publisher offering books matched to a resolution.
+- **Play "reading goal tracker":** all ten are trackers (Goodreads, Bookmory, Bookly, Leero, OnePage, Yuuna, Bookadoro...). They log books; none sells them. People setting a January reading goal still need the book.
+- **Play "habit books":** mostly single-title apps named after one book (several "Atomic Habits Offline" apps, "The Power of Habit in Hindi"), plus habit trackers.
+- **App Store "new year resolution books" / "habit books" (India):** Reset365, bucket-list and goal apps, Deepstash, LeapAhead, 12min summaries, Margins and other trackers. No book publisher.
+- Already drafted and not repeated: the 10 Dec New Year event, `habit`/`goal` keyword swaps (11 Dec, 14 Dec, 17 Dec), 21 Dec January promotional text, summaries-vs-whole-books (12 Dec).
+
+### 1. "Resolution shelf" paragraph for the Play full description and App Store description (paste after the 24 Dec confidence paragraph during January only; 312 chars)
+```
+Set a 2027 reading goal? Here are the books to meet it. Limitless for habits and confidence, Minimalist Living for a lighter home and diary, Love Life and Work for a saner work year, and Four Hearts, One Story if the goal is simply to read more. Preview first, buy only the one you will finish.
+```
+All four are listed on penastory.com as App eBooks (checked 22-25 Dec). Swap it out in February. No author names for Limitless / Minimalist Living until the app team confirms them.
+
+### 2. Play short-description variant O for the listing experiment (76/80; January only)
+```
+A book for each 2027 resolution. Read a preview, buy only what you'll finish.
+```
+Run in January, ahead of M and N if the experiment slot is free on 1 Jan. Never add "free books".
+
+### 3. App Store product page optimization test (new: we have only drafted Play experiments so far)
+Apple lets one test run at a time with up to three treatments of icon, screenshots and app previews, for up to 90 days; new treatment metadata needs App Review, and icon tests need the alternate icons inside the app binary ([Apple](https://developer.apple.com/app-store/product-page-optimization/)). So test screenshots only (no new build needed):
+- **Original:** current screenshots.
+- **Treatment A, "goal" first frame:** caption `Your 2027 goal starts here.` (27/30) over the library showing Limitless, Minimalist Living, Love Life and Work.
+- **Treatment B, "kids" first frame:** caption `Stories your child finishes.` (28/30) over the Ramayana reading screen (ties to the kids/mythology cluster, our biggest blog cluster).
+- Traffic: 50% to the treatments (25% each). Run 1 Jan to mid-Feb; whichever beats the original on conversion becomes the default set. Don't apply a winner mid-test (applying ends the test).
+
+### 4. Screenshot caption for the Play default set, January (25/30)
+```
+One resolution, one book.
+```
+Image: the 4 app eBooks above as a 2x2 grid with a one-word label each (Habits, Declutter, Balance, Read more).
