@@ -931,3 +931,55 @@ Apple lets one test run at a time with up to three treatments of icon, screensho
 One resolution, one book.
 ```
 Image: the 4 app eBooks above as a 2x2 grid with a one-word label each (Habits, Declutter, Balance, Read more).
+
+## 2026-12-26 (afternoon run): "thank you" stories on Play are bedtime and AI-story apps, a Sankranti/Pongal slot nobody holds, and Apple's featuring nomination (not drafted before)
+
+### Re-check (26 Dec 2026, store pages read directly)
+- **Play:** unchanged. 500+ downloads, no rating shown, updated 7 Oct 2025.
+- **App Store:** unchanged, v1.0.3, name "Pen A Story", subtitle still "Where readers feel the ink".
+- **New observation:** Apple's "You might also like" row on our page is now Telugu and devotional reading apps (Ramayanam Telugu, Grandhalayam / TeluguOne Novels, Bhagavad Gita Telugu, Yatharth Geeta) plus kids' bedtime apps (Kidtale, Story Time). Apple already files us next to Ramayana and Telugu readers, which is where the Sankranti item below aims.
+- None of the 5-25 Dec drafts is live. Job one is still the 80-character Play short description (5 Dec draft).
+
+### What "thank you" searchers see on Play (searched today, tied to today's post /gratitude-stories-for-kids/)
+- **"gratitude stories for kids":** Storybook (calm bedtime), Little Stories: Bedtime Books, Short Stories for Kids to Read, Oscar Stories (AI-made stories), Your Little Hero, English Audio Stories, Bedtime Bible Stories, then two gratitude journals (Calluna, My Gratitude Jar).
+- **"thank you stories kids":** Little Stories, Story Whisper, Pinkfong, several "Bedtime Stories for Kids" apps, Oscar.
+- **"sankranti stories":** nothing for readers: story-template editors, status/quote makers, short-drama apps, one "Moral Stories Offline". No publisher, no festival reading. Open slot.
+- The "written by people" line (9 Dec) already answers the AI-story apps; not repeated. The "Stories with a moral" paragraph (17 Dec) covers values in general; today adds only the gratitude words.
+
+### 1. Gratitude sentence for the Play full description (append to the 17 Dec "Stories with a moral" paragraph; 176 chars)
+```
+Want stories about saying thank you? Read a chapter of RAMAYANA, where help is always repaid, or a 2Min Stories tale at bedtime, then ask your child who they would thank today.
+```
+Adds "thank you" and "bedtime" next to "moral". Only books already in the app are named. Keep "gratitude" out of the App Store keyword field (journal apps own it; we would lose).
+
+### 2. Sankranti / Pongal reading event (Play Promotional content + App Store In-App Event), 10-17 Jan 2027
+Check the 2027 festival dates before scheduling; the window covers Bhogi, Sankranti/Pongal and Kanuma/Mattu Pongal.
+- **Event name (≤30):** `Sankranti Stories Week` (22)
+- **Short description (≤50):** `A thank-you story a night, from Ramayana and more` (49)
+- **Long description (≤120, App Store):** `For Sankranti and Pongal: one short story a night about saying thank you. Ramayana chapters and 2Min Stories, by Indian authors.` is 129, too long; use:
+```
+For Sankranti and Pongal: a short thank-you story each night. Ramayana chapters and 2Min Stories by Indian authors.
+```
+(114/120). Event type on iOS: "Special Event". Deep link: the RAMAYANA book screen. Image: kite or kolam motif with the Ramayana cover, no festival text burnt into the image (Apple rejects small text).
+- On Play, link the event to the tracked listing (`&referrer=utm_source%3Dplay_event%26utm_medium%3Dorganic%26utm_campaign%3Dsankranti-2027`) if the developer can add a referrer; otherwise plain listing.
+- Not repeated: New Year (10 Dec), Republic Day (12 Dec), Ram Navami-Hanuman Jayanti (14 Dec), World Book Day (19 Dec) events.
+
+### 3. App Store featuring nomination (App Store Connect -> Featuring -> Nominations -> new). Not drafted before.
+Apple asks for "a minimum of two weeks notice" and suggests nominating "up to three months in advance" ([Apple, Getting featured](https://developer.apple.com/app-store/getting-featured/)). Types are New Content, App Enhancements and App Launch; an In-App Event can be attached; up to 5 supporting URLs ([Apple help](https://developer.apple.com/help/app-store-connect/manage-featuring-nominations/nominate-your-app-for-featuring/)). Sankranti (event from 10 Jan) is 15 days away, right at Apple's minimum: nominate it by 27 Dec if someone can, otherwise just run the event. The better target is the **Republic Day** event (12 Dec draft "Republic Day: Read the Heroes", 15-26 Jan) by **1 Jan**.
+- **Name:** `Republic Day: Read the Heroes` (same as the In-App Event, attach it)
+- **Type:** New Content
+- **Publish date:** 15-26 Jan 2027 · **Region:** India · **Platform:** iPhone, iPad
+- **Description (paste):**
+```
+Pen A Story is an Indian publishing house; every book in the app is an edited book by a named Indian author. For Republic Day week we are highlighting stories of India's freedom fighters and RAMAYANA for children, retold in 13 short illustrated chapters. Readers preview each book before buying, and there are no ads between pages. The event runs 15-26 January for readers in India.
+```
+- **Helpful details:** English UI; books aimed at ages 6-14 and families; small independent publisher.
+- **Supporting URLs:** https://penastory.com/the-unforgotten-heroes-sp/ , https://penastory.com/ramayana/ (both 200 today).
+- Same check as 12 Dec: nominate only once the in-app description of The Unforgotten Heroes matches the landing page (biographies of Netaji, Gandhi, Nehru). If it can't be fixed by 1 Jan, nominate RAMAYANA alone as New Content for Ram Navami instead (event drafted 14 Dec), at least two weeks before it starts.
+- Don't claim a rating, download count or awards. Apple may ask for promotional art if considered; have the 1024x500 feature graphic (5 Dec) and Ramayana screenshots ready.
+
+### 4. Screenshot caption for the kids set (29/30)
+```
+Stories that teach thank you.
+```
+Image: the Ramayana reading screen on the chapter where Hanuman finds Sita, or a 2Min Stories page. Use in January, next to the Sankranti event.
