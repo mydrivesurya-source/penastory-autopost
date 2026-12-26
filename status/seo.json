@@ -1,28 +1,5 @@
 {
- "checked_at": "2026-12-26T23:28:26+05:30",
+ "checked_at": "2026-12-27T00:14:04+05:30",
  "wp_login": "ok",
- "waiting": [
-  "seo/linkedin/2026-12-05.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-06.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-07.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-08.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-09.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-10.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-11.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-12.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-13.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-14.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-15.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-16.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-17.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-18.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-19.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-20.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-21.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-22.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-23.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-24.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-25.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
-  "seo/linkedin/2026-12-26.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets"
- ]
+ "waiting": []
 }
