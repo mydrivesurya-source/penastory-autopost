@@ -1,0 +1,11 @@
+{
+ "type": "posts",
+ "slug": "penastory-vs-pratilipi-best-ebook-app-india-2026",
+ "replace": [
+  {
+   "old": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dpenastory-vs-pratilipi-best-ebook-app-india-2026\""
+  }
+ ],
+ "reason": "Install buttons pointed to a non-existent Play ID / App Store link without app id, or an untracked Play link; swapped to the tracked Play link (campaign=slug) and the /in/ App Store link. Link targets only; no text changed."
+}

@@ -1,0 +1,15 @@
+{
+ "type": "posts",
+ "slug": "indian-endurance-story-books",
+ "replace": [
+  {
+   "old": "href=\"https://play.google.com/store/apps/details?id=com.penastory\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dindian-endurance-story-books\""
+  },
+  {
+   "old": "href=\"https://apps.apple.com/app/pen-a-story\"",
+   "new": "href=\"https://apps.apple.com/in/app/pen-a-story/id6747184071\""
+  }
+ ],
+ "reason": "Install buttons pointed to a non-existent Play ID / App Store link without app id, or an untracked Play link; swapped to the tracked Play link (campaign=slug) and the /in/ App Store link. Link targets only; no text changed."
+}

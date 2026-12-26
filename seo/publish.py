@@ -4,7 +4,8 @@ Reads what the daily Claude SEO task commits and pushes it live:
 
   seo/posts/YYYY-MM-DD-<slug>.md   new blog post -> penastory.com (WordPress REST API)
   seo/fixes/YYYY-MM-DD-<slug>.json title / meta fixes for an existing post or page
-  seo/linkedin/YYYY-MM-DD.md        LinkedIn post (LinkedIn Posts API)
+  seo/linkedin/YYYY-MM-DD.md        LinkedIn post (LinkedIn Posts API) - paused by Surya 26 Dec 2026
+  seo/edits/YYYY-MM-DD-<slug>.json  exact-string swaps / appended CTA in a post body (see apply_edit)
   seo/quora/YYYY-MM-DD.md           Quora answer drafts (Quora has no API: never posted automatically)
 
 Post file format (front matter between --- lines, then Markdown body):
@@ -188,6 +189,34 @@ def apply_fix(path, auth):
             "error": None if ok else "rankmath/v1/updateMeta failed"}
 
 
+def apply_edit(path, auth):
+    """seo/edits/*.json: {"type": "posts", "slug": ..., "replace": [{"old": ..., "new": ...}], "append": "<html>"}
+    Exact-string swaps in the stored post body (every occurrence). Fails without writing if any 'old' is missing
+    or the page is built with Elementor (its body isn't post_content)."""
+    d = json.load(open(path, encoding="utf-8"))
+    typ = d.get("type", "posts")
+    st, res, _ = wp("GET", f"{typ}?slug={d['slug']}&context=edit&_fields=id,link,content,meta", auth=auth)
+    if st != 200 or not res:
+        return {"ok": False, "kind": "edit", "error": f"not found: {typ}/{d['slug']} ({st})"}
+    item = res[0]
+    if (item.get("meta") or {}).get("_elementor_edit_mode") == "builder":
+        return {"ok": False, "kind": "edit", "error": "Elementor page: edit by hand"}
+    raw = item["content"]["raw"]
+    counts = []
+    for r in d.get("replace", []):
+        n = raw.count(r["old"])
+        if n == 0:
+            return {"ok": False, "kind": "edit", "error": f"text not found: {r['old'][:80]}"}
+        raw = raw.replace(r["old"], r["new"])
+        counts.append(n)
+    if d.get("append") and d["append"] not in raw:
+        raw = raw.rstrip() + "\n\n" + d["append"]
+    st, res, _ = wp("POST", f"{typ}/{item['id']}", {"content": raw}, auth)
+    ok = st in (200, 201)
+    return {"ok": ok, "kind": "edit", "url": item.get("link"), "replaced": counts,
+            "error": None if ok else f"{st} {str(res)[:300]}"}
+
+
 # ---------------- LinkedIn ----------------
 def post_linkedin(path):
     tok, author = os.environ.get("LINKEDIN_TOKEN"), os.environ.get("LINKEDIN_AUTHOR")
@@ -209,7 +238,8 @@ def main():
     done = done_keys()
     waiting = []
     auth = wp_auth()
-    for kind, pattern, fn in (("post", "seo/posts/*.md", publish_post), ("fix", "seo/fixes/*.json", apply_fix)):
+    for kind, pattern, fn in (("post", "seo/posts/*.md", publish_post), ("fix", "seo/fixes/*.json", apply_fix),
+                              ("edit", "seo/edits/*.json", apply_edit)):
         for p in sorted(glob.glob(os.path.join(ROOT, pattern))):
             rel = os.path.relpath(p, ROOT)
             if rel in done:
