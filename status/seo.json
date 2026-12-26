@@ -1,5 +1,6 @@
 {
- "checked_at": "2026-12-26T23:20:54+05:30",
+ "checked_at": "2026-12-26T23:28:26+05:30",
+ "wp_login": "ok",
  "waiting": [
   "seo/linkedin/2026-12-05.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
   "seo/linkedin/2026-12-06.md: add LINKEDIN_TOKEN and LINKEDIN_AUTHOR secrets",
