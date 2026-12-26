@@ -63,3 +63,40 @@
 {"ok": true, "kind": "fix", "url": "https://penastory.com/best-self-help-ebooks-india/", "error": null, "file": "seo/fixes/2026-12-25-best-self-help-ebooks-india.json", "at": "2026-12-26T23:17:24+05:30"}
 {"ok": true, "kind": "fix", "url": "https://penastory.com/best-bedtime-stories-for-kids-english/", "error": null, "file": "seo/fixes/2026-12-26-best-bedtime-stories-for-kids-english.json", "at": "2026-12-26T23:17:26+05:30"}
 {"ok": true, "kind": "fix", "url": "https://penastory.com/best-books-for-5-year-olds-india-2026/", "error": null, "file": "seo/fixes/2026-12-26-best-books-for-5-year-olds-india-2026.json", "at": "2026-12-26T23:17:28+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-2-minute-bedtime-stories-kids-india.json", "at": "2026-12-26T23:34:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-app-download.json", "at": "2026-12-26T23:35:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-childrens-books-hindi.json", "at": "2026-12-26T23:36:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-childrens-books-india-2025.json", "at": "2026-12-26T23:37:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-ebook-app-for-students-india.json", "at": "2026-12-26T23:38:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-ebooks-to-read-in-india.json", "at": "2026-12-26T23:39:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-indian-childrens-adventure-books-2026.json", "at": "2026-12-26T23:40:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-online-reading-app-india.json", "at": "2026-12-26T23:41:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-parenting-ebooks-india-2026.json", "at": "2026-12-26T23:42:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-self-help-ebooks-india-2026.json", "at": "2026-12-26T23:43:31+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-self-help-ebooks-india.json", "at": "2026-12-26T23:44:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-short-stories-english-adults-india.json", "at": "2026-12-26T23:45:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-best-thriller-ebook-app-india.json", "at": "2026-12-26T23:46:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-books-about-purpose-resilience-india.json", "at": "2026-12-26T23:47:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-buy-ebooks-online-india-under-100-rupees.json", "at": "2026-12-26T23:48:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-buy-novels-online-india.json", "at": "2026-12-26T23:49:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-child-health-tips-for-indian-mothers-2026.json", "at": "2026-12-26T23:50:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-childrens-ebooks-india.json", "at": "2026-12-26T23:51:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-digital-books-for-kids-india.json", "at": "2026-12-26T23:52:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-digital-library-india.json", "at": "2026-12-26T23:53:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-ebook-reading-habits-india.json", "at": "2026-12-26T23:54:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-english-story-books-online-india.json", "at": "2026-12-26T23:55:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-free-short-stories-hindi-online.json", "at": "2026-12-26T23:56:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-hindi-story-app-read-hindi-stories-online.json", "at": "2026-12-26T23:57:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-how-to-build-reading-habit-children-india.json", "at": "2026-12-26T23:58:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-indian-author-ebooks-online.json", "at": "2026-12-26T23:59:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-indian-endurance-story-books.json", "at": "2026-12-27T00:00:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-indian-mythology-ebooks-online-2.json", "at": "2026-12-27T00:01:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-indian-mythology-ebooks-online.json", "at": "2026-12-27T00:02:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-indian-romance-story-app.json", "at": "2026-12-27T00:03:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-marathi-ebooks-online.json", "at": "2026-12-27T00:04:32+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-online-books-india-app.json", "at": "2026-12-27T00:05:33+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-pen-a-story-app-review-india-2026.json", "at": "2026-12-27T00:06:33+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-penastory-vs-pratilipi-best-ebook-app-india-2026.json", "at": "2026-12-27T00:07:33+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-short-story-app-india.json", "at": "2026-12-27T00:08:33+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-story-reading-app-for-kids-india.json", "at": "2026-12-27T00:09:33+05:30"}
+{"ok": false, "kind": "edit", "error": "URLError(OSError(101, 'Network is unreachable'))", "file": "seo/edits/2026-12-26-thriller-ebooks-india.json", "at": "2026-12-27T00:10:33+05:30"}
