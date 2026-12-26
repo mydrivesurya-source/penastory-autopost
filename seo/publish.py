@@ -253,7 +253,8 @@ def main():
                 rec = {"ok": False, "kind": kind, "error": repr(e)[:300]}
             rec["file"] = rel
             log(rec)
-    for p in sorted(glob.glob(os.path.join(ROOT, "seo/linkedin/*.md"))):
+    linkedin_files = [] if os.environ.get("LINKEDIN_PAUSED", "1") == "1" else glob.glob(os.path.join(ROOT, "seo/linkedin/*.md"))
+    for p in sorted(linkedin_files):  # paused by Surya 26 Dec 2026; set LINKEDIN_PAUSED=0 to resume
         rel = os.path.relpath(p, ROOT)
         if rel in done:
             continue
