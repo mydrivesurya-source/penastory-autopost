@@ -237,7 +237,11 @@ def main():
         rec["file"] = rel
         log(rec)
     os.makedirs(os.path.dirname(STATUS), exist_ok=True)
-    json.dump({"checked_at": now(), "waiting": waiting}, open(STATUS, "w"), indent=1, ensure_ascii=False)
+    wp_login = "no secrets"
+    if auth:
+        st, res, _ = wp("GET", "users/me?_fields=id", auth=auth)
+        wp_login = "ok" if st == 200 else f"failed {st}"
+    json.dump({"checked_at": now(), "wp_login": wp_login, "waiting": waiting}, open(STATUS, "w"), indent=1, ensure_ascii=False)
     print("waiting:", *waiting, sep="\n  ")
 
 
