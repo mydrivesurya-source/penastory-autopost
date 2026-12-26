@@ -138,6 +138,16 @@ def seo_meta(d):
     return m
 
 
+def rank_math(pid, d, auth):
+    """Rank Math fields aren't writable via wp/v2 meta; use Rank Math's own endpoint."""
+    m = seo_meta(d)
+    if not m:
+        return True
+    st, _, _ = http("POST", f"{WP_URL}/wp-json/rankmath/v1/updateMeta",
+                    {"objectID": pid, "objectType": "post", "meta": m}, auth)
+    return st == 200
+
+
 def publish_post(path, auth):
     meta, body = parse_post(path)
     slug = meta.get("slug") or re.sub(r"^\d{4}-\d\d-\d\d-", "", os.path.basename(path)[:-3])
@@ -161,8 +171,9 @@ def publish_post(path, auth):
             data.pop("meta")
             st, res, _ = wp("POST", "posts", data, auth)
     ok = st in (200, 201)
+    rm = rank_math(res["id"], meta, auth) if ok else False
     return {"ok": ok, "kind": "post", "url": res.get("link") if ok else None,
-            "seo_meta_sent": "meta" in data, "error": None if ok else f"{st} {str(res)[:300]}"}
+            "seo_meta_sent": rm, "error": None if ok else f"{st} {str(res)[:300]}"}
 
 
 def apply_fix(path, auth):
@@ -171,11 +182,10 @@ def apply_fix(path, auth):
     st, res, _ = wp("GET", f"{typ}?slug={d['slug']}", auth=auth)
     if st != 200 or not res:
         return {"ok": False, "kind": "fix", "error": f"not found: {typ}/{d['slug']} ({st})"}
-    pid = res[0]["id"]
-    st, res, _ = wp("POST", f"{typ}/{pid}", {"meta": seo_meta(d)}, auth)
-    ok = st in (200, 201)
-    return {"ok": ok, "kind": "fix", "url": res.get("link") if ok else None,
-            "error": None if ok else f"{st} {str(res)[:300]}"}
+    pid, link = res[0]["id"], res[0].get("link")
+    ok = rank_math(pid, d, auth)
+    return {"ok": ok, "kind": "fix", "url": link if ok else None,
+            "error": None if ok else "rankmath/v1/updateMeta failed"}
 
 
 # ---------------- LinkedIn ----------------
