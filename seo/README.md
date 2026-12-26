@@ -3,7 +3,7 @@
 Runs every day with no laptop. A scheduled Claude task does the research and writing, commits here, and the
 `SEO publish` GitHub Action (`.github/workflows/seo.yml`, script `seo/publish.py`) puts it live.
 
-**Main goal: app downloads.** Runs 3x daily (IST): 9:41 new app-install post · 14:41 on-page fixes + app store listing drafts (aso.md) · 18:41 LinkedIn, Quora drafts, indexing/ranking check. Work log in worklog.md. Use Play links with referrer=utm_source%3D<channel>... so downloads show by source in Play Console.
+**Main goal: app downloads.** Runs 3x daily (IST): 9:41 new app-install post + 2 internal-link edits · 14:41 conversion sweep (10 link/CTA edits a day, 3 title/meta fixes) + app store listing drafts (aso.md) · 18:41 verify what went live, Quora drafts, indexing/ranking check. LinkedIn paused (Surya, 26 Dec 2026). WordPress login is in GitHub secrets and works (26 Dec). Work log in worklog.md. Use Play links with referrer=utm_source%3D<channel>... so downloads show by source in Play Console.
 
 Surya's decision (4 Dec 2026): Pen A Story only (not Vydic). Claude may publish new posts and fix titles/meta on
 penastory.com directly, without asking. He gets one short daily summary.
