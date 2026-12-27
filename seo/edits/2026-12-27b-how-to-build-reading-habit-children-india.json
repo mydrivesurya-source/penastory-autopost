@@ -1,0 +1,11 @@
+{
+ "type": "posts",
+ "slug": "how-to-build-reading-habit-children-india",
+ "replace": [
+  {
+   "old": "href=\"https://penastory.com/shop/\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dhow-to-build-reading-habit-children-india\""
+  }
+ ],
+ "reason": "Conversion sweep: CTA links pointed to the website shop/category for app-only eBooks; swapped the link target to the tracked Play link (campaign=slug). Link targets only; no author text changed."
+}

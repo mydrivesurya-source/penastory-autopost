@@ -1,0 +1,11 @@
+{
+ "type": "posts",
+ "slug": "best-bedtime-stories-for-kids-english",
+ "replace": [
+  {
+   "old": "href=\"https://penastory.com/product-category/childrens-books/\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-bedtime-stories-for-kids-english\""
+  }
+ ],
+ "reason": "Conversion sweep: CTA links pointed to the website shop/category for app-only eBooks; swapped the link target to the tracked Play link (campaign=slug). Link targets only; no author text changed."
+}

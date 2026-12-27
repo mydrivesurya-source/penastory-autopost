@@ -983,3 +983,30 @@ Pen A Story is an Indian publishing house; every book in the app is an edited bo
 Stories that teach thank you.
 ```
 Image: the Ramayana reading screen on the chapter where Hanuman finds Sita, or a 2Min Stories page. Use in January, next to the Sankranti event.
+
+## 2026-12-27 (afternoon run): Play now shows 1K+ installs; "patience stories for kids" on Play is generic bedtime, Aesop, Bible and AI-story apps with no Indian publisher
+
+### Re-check (27 Dec 2026, store pages read directly)
+- **Play:** install band moved to **1K+** (it was 500+ on 23 Dec). Everything else unchanged: short description "It is a e-Publishing house", full description still opens "Discover, Read stories Like Never Before / Dive into books", last updated 7 Oct 2025, no rating shown. The 5 Dec rewrite is still job one, and with more people reaching the page it matters more now.
+- **App Store:** unchanged (v1.0.3, no ratings shown).
+
+### What patience and moral-story searchers see on Play (searched "patience stories for kids", India, today; tied to today's post /patience-stories-for-kids/)
+Top results: Little Stories: Bedtime Books, Short Stories for Kids to Read, Tap to Sleep, Bedtime Stories - Kids Books, Kids Books & Stories, English Stories Kids - Offline, Aesop's Fables, Story Time AI, Tamil Kids Stories, Bedtime Bible Stories, Oscar Stories (AI), FoxStoria. None is an Indian publisher, none names its authors, and none offers Panchatantra or Ramayana stories as a book you keep. That is the opening: "Indian stories by named authors" is the line nobody on this results page can say.
+
+### 1. Patience sentence for the Play full description (add to the 17 Dec "Stories with a moral" paragraph; 138 chars)
+```
+Short stories for the waits in a child's day, at the clinic, the bus stop or the dosa queue: 2 Minute Stories and more, by Indian authors.
+```
+Don't promise a "patience" collection in the app unless one exists; this sentence only says the books are short.
+
+### 2. Play short-description variant P for the listing experiment (73/80; kids' traffic)
+```
+Short Indian stories for kids by named authors. Read and keep every book.
+```
+Test against the current default and variant N/O for 14 days (Play Console -> Grow -> Store listing experiments). "Keep every book" is true only if purchases stay in the reader's library; check that with the developer before running it.
+
+### 3. Screenshot caption for the kids set (30/30)
+```
+A 2-minute story for any wait.
+```
+Image: a 2 Minute Stories page in the reader. Pair it with the 26 Dec "Stories that teach thank you." caption, not in place of it.
