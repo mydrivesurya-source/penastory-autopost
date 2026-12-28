@@ -1,0 +1,12 @@
+{
+ "type": "posts",
+ "slug": "best-childrens-ebooks-india-2026",
+ "replace": [
+  {
+   "old": "<a href=\"https://penastory.com\">Download Pen A Story free</a>",
+   "new": "<a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-childrens-ebooks-india-2026\">Download Pen A Story free</a>"
+  }
+ ],
+ "append": "<p><strong>Related:</strong> <a href=\"https://penastory.com/makar-sankranti-stories-for-kids/\">Makar Sankranti stories for kids: 6 tales from Pongal to Lohri</a> (Basava the bull, Govardhan, Bhagiratha, Dulla Bhatti).</p><p>On iPhone or iPad: <a href=\"https://apps.apple.com/in/app/pen-a-story/id6747184071\">Pen A Story on the App Store</a>. The app is free to download; books are bought inside the app.</p>",
+ "reason": "Indexed kids' post: closing 'Download Pen A Story free' CTA pointed to the home page (no store link on the page); swapped to the tracked Play link and appended iOS link + Related link to today's /makar-sankranti-stories-for-kids/. No author text changed."
+}
