@@ -1010,3 +1010,35 @@ Test against the current default and variant N/O for 14 days (Play Console -> Gr
 A 2-minute story for any wait.
 ```
 Image: a 2 Minute Stories page in the reader. Pair it with the 26 Dec "Stories that teach thank you." caption, not in place of it.
+
+## 2026-12-28 (afternoon run): festival-name searches (Pongal, Lohri) on both stores return photo frames, stickers and wish makers; Indian kids' story searches return Hindi audio and Panchatantra apps with no named authors
+
+### Re-check (28 Dec 2026)
+- Store pages could not be read directly this run (play.google.com fetch not permitted); listing state carried over from 27 Dec (Play 1K+, short description "It is a e-Publishing house", App Store v1.0.3). The 5 Dec rewrite is still job one.
+
+### What festival and Indian-story searchers see (web search of play.google.com / apps.apple.com today, tied to today's post /makar-sankranti-stories-for-kids/)
+- **"Pongal / Lohri festival stories for kids":** Pongal Photo Frame (two apps), Happy Pongal Animated Stickers, Wisher (wishes/status maker), UtsavMitra (festival planner), a Pongal games/wishes app, Lohri Greetings Messages Frame (App Store). Only one story app shows (Naani: Hindi Bedtime Stories). Nobody offers festival stories to read.
+- **"Indian festival stories for children, Panchatantra, Ramayana":** Naani (Hindi bedtime audio), Hindi Stories - Kahani Kathayen, Tamil Stories With Audio, Panchtantra Ki Kahaniyan, Panchatantra Stories, Hindi Kahaniya, Vatsa: Bedtime Stories. All are anonymous story collections or audio; none is a publisher with named Indian authors or a Ramayana book you buy and keep.
+- Not repeated: the 26 Dec Sankranti Stories Week event and "sankranti stories" check; this run covers the regional festival names and the copy that answers them.
+
+### 1. Regional-names sentence for the Play full description and App Store description (January only; paste under the 26 Dec gratitude sentence; 172 chars)
+```
+Sankranti, Pongal, Lohri, Bihu or Uttarayan: whatever your family calls the January harvest festival, read a short Ramayana chapter or a 2 Minute Story together that night.
+```
+Google indexes the Play full description, so the five festival names put us into searches that today return only photo frames. Remove it after 20 Jan so the description doesn't go stale.
+
+### 2. Play custom store listing search keywords, "Kids' festival stories" page (Play Console -> Grow -> Custom store listings -> search keywords; 10-20 Jan 2027)
+`pongal stories`, `lohri story for kids`, `sankranti story`, `bihu stories`, `uttarayan kite story`, `harvest festival stories`
+Point the page's headline at the kids set (2 Minute Stories, Ramayana, Where Are My Boots?). Link the blog's January buttons to this listing if the developer gives it a listing URL (see 22 Dec note).
+
+### 3. Differentiator line against the anonymous story apps (Play short-description variant Q, 76/80; kids' traffic, January)
+```
+Indian festival and moral stories for kids, written by named Indian authors.
+```
+Every competing result above is an unattributed collection or audio app; "named Indian authors" is the line they can't use. Test against variant P (27 Dec) for 14 days.
+
+### 4. Screenshot caption for the kids set (27/30)
+```
+A story for every festival.
+```
+Image: the Ramayana reading screen or a 2 Minute Stories page; use 1-20 Jan, alongside the 26 Dec Sankranti event.

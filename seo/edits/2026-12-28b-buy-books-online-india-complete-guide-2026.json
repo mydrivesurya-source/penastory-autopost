@@ -1,0 +1,12 @@
+{
+ "type": "posts",
+ "slug": "buy-books-online-india-complete-guide-2026",
+ "replace": [
+  {
+   "old": "href=\"https://penastory.com/shop/\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbuy-books-online-india-complete-guide-2026\""
+  }
+ ],
+ "reason": "Conversion sweep: CTA links pointed to the website shop/category for app-only eBooks; swapped the link target to the tracked Play link (campaign=slug). Link targets only; no author text changed. Page had no store link: appended one short app CTA (Play + iOS).",
+ "append": "<p><strong>Read it in the Pen A Story app:</strong> Start with <a href=\"https://penastory.com/product/four-hearts-one-story/\">Four Hearts, One Story</a> or <a href=\"https://penastory.com/product/2min-stories/\">2 Minute Stories</a>. <a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbuy-books-online-india-complete-guide-2026\">Get it on Google Play</a> · <a href=\"https://apps.apple.com/in/app/pen-a-story/id6747184071\">Download on the App Store</a>. The app is free to download; books are bought inside the app.</p>"
+}
