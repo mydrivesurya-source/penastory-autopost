@@ -1,0 +1,11 @@
+{
+ "type": "posts",
+ "slug": "how-to-build-reading-habit-children-india",
+ "replace": [
+  {
+   "old": "href=\"https://penastory.com/product/2-minute-stories/\"",
+   "new": "href=\"https://penastory.com/product/2min-stories/\""
+  }
+ ],
+ "reason": "Conversion sweep 29 Dec: broken 2-minute-stories/ (404) -> 2min-stories/. Link targets only; no author text changed."
+}

@@ -1,0 +1,15 @@
+{
+ "type": "posts",
+ "slug": "best-childrens-books-india-2025",
+ "replace": [
+  {
+   "old": "href=\"https://penastory.com/product/jungle-grace/\"",
+   "new": "href=\"https://penastory.com/product/the-jungle-grace/\""
+  },
+  {
+   "old": "href=\"https://penastory.com/product-category/childrens-books/\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-childrens-books-india-2025\""
+  }
+ ],
+ "reason": "Conversion sweep 29 Dec: broken jungle-grace/ (404) -> the-jungle-grace/; /product-category/childrens-books/ CTA -> tracked Play. Link targets only; no author text changed."
+}

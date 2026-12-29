@@ -1,0 +1,11 @@
+{
+ "type": "posts",
+ "slug": "best-self-help-ebooks-india-2026",
+ "replace": [
+  {
+   "old": "href=\"https://penastory.com/shop/\"",
+   "new": "href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-self-help-ebooks-india-2026\""
+  }
+ ],
+ "reason": "Conversion sweep 29 Dec: /shop/ CTA -> tracked Play. Link targets only; no author text changed."
+}

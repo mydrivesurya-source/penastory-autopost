@@ -1042,3 +1042,35 @@ Every competing result above is an unattributed collection or audio app; "named 
 A story for every festival.
 ```
 Image: the Ramayana reading screen or a 2 Minute Stories page; use 1-20 Jan, alongside the 26 Dec Sankranti event.
+
+## 2026-12-29 (afternoon run): "word search for kids" on both stores is game apps (no printable/book option); "moral stories / hard work" is big anonymous collections ("1000+ stories", offline packs)
+
+### Re-check (29 Dec 2026)
+- Store pages not read directly this run; listing state carried over from 27 Dec (Play 1K+, short description "It is a e-Publishing house", App Store v1.0.3). The 5 Dec rewrite is still job one.
+
+### What searchers see (web search of play.google.com / apps.apple.com today, tied to today's post /hard-work-stories-for-kids/ and the activity-book pages fixed today)
+- **"word search puzzle kids app India":** Kids Word Search Games Puzzle, Kids Word Search Puzzle Games, Word Search Puzzle Brain Games, Word Searching Puzzle for kids, Kids Word Search (Play); Kids Word Search Puzzles (App Store); Hindi Word Search. All are tap-to-play games. None offers a book of puzzles a parent can print or solve away from the screen.
+- **"moral stories for kids hard work":** Moral Stories for Kids: 1000+, Moral Play: Kids Stories, English Moral Stories Offline, Moral Stories Offline, Inspiring Stories - Motivation, Hindi Moral Stories Kids, Kids Tamil Stories. Volume claims and offline packs; no named authors, no books.
+- Not repeated: 27 Dec patience sentence, 28 Dec "named Indian authors" variant Q. This run covers activity books (screen-free angle) and effort/hard-work stories.
+
+### 1. Activity-books sentence for the Play full description and App Store description (paste under the kids paragraph; 160 chars)
+```
+Want less screen time? Our activity books, 300 Word Search Puzzles and 500 Drawing Sheets for Children, can be printed at home and solved with a pencil.
+```
+Every word-search result above is a game that keeps the child on the phone; parents searching "word search for kids" who want the opposite have no store option. Check with the team that both books are downloadable/printable from the app before pasting (the website page for 300 Word Search says "print or solve on a tablet").
+
+### 2. Play short-description variant R for the listing experiment (75/80; parents of 5-10 year olds)
+```
+Indian stories and printable activity books for kids, by named Indian authors
+```
+Run after variant P/Q finish (14 days each); compare installs from "kids" traffic.
+
+### 3. Hard-work line for the "Stories with a moral" paragraph (17 Dec) (118 chars)
+```
+Stories about trying again: Ekalavya, Dashrath Manjhi's road through the hill, and short tales for children to read tonight.
+```
+Only paste if the app's kids shelf links to the blog post or carries such stories; otherwise keep it for the custom store listing below.
+
+### 4. Play custom store listing search keywords, "Screen-free kids" page (Play Console -> Grow -> Custom store listings; January 2027)
+`word search book for kids`, `printable puzzles for kids`, `drawing sheets for children`, `screen free activities kids`, `hard work stories for kids`
+Headline the page with 300 Word Search Puzzles and 500 Drawing Sheets for Children; link /benefits-of-word-search-puzzles-for-kids/ and /best-kids-activity-books-india-2026/ buttons to it if the developer shares the listing URL.
