@@ -1,0 +1,12 @@
+{
+ "type": "posts",
+ "slug": "best-indian-childrens-adventure-books-2026",
+ "replace": [
+  {
+   "old": "<a href=\"https://penastory.com/shop/\">full shop</a>",
+   "new": "<a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-indian-childrens-adventure-books-2026\">Pen A Story app</a>"
+  }
+ ],
+ "append": "<p><strong>Related:</strong> <a href=\"https://penastory.com/hard-work-stories-for-kids/\">Hard work stories for kids: 6 short tales about trying again</a> (Ekalavya, the Ant and the Grasshopper, Dashrath Manjhi).</p>",
+ "reason": "Surfacing on-site for 'hard work stories for kids'; FAQ /shop/ link swapped to tracked Play link (app-only titles) and one Related link appended to today's /hard-work-stories-for-kids/."
+}
