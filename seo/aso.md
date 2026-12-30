@@ -1074,3 +1074,32 @@ Only paste if the app's kids shelf links to the blog post or carries such storie
 ### 4. Play custom store listing search keywords, "Screen-free kids" page (Play Console -> Grow -> Custom store listings; January 2027)
 `word search book for kids`, `printable puzzles for kids`, `drawing sheets for children`, `screen free activities kids`, `hard work stories for kids`
 Headline the page with 300 Word Search Puzzles and 500 Drawing Sheets for Children; link /benefits-of-word-search-puzzles-for-kids/ and /best-kids-activity-books-india-2026/ buttons to it if the developer shares the listing URL.
+
+## 30 Dec 2026 (B afternoon)
+
+### What searchers see (web search of play.google.com / apps.apple.com today, tied to /chandrayaan-3-books-for-kids-india/ and the parenting/child-health pages edited today)
+- **"Chandrayaan space stories for kids app":** Chandrayaan Space Simulator, ISRO Moon Mission, Chandrayan 3: Mission Moon (games/simulators); Storyland, Astrara, My Spacecraft, Spacepedia (generic or non-Indian space). No app offers a book that tells the Chandrayaan-3 story to children.
+- **"parenting child health ebook app India mothers":** Healofy, BabyChakra, Motherhood Care, Nanhe Kadam, Garbh Sanskar Guru, Parents India (magazine). Community/tracker apps; none sells a child-health guide book.
+- Not repeated: 29 Dec activity-books sentence + variant R, 28 Dec festival sentence + variant Q.
+
+### 1. Space sentence for the Play full description and App Store description (paste in the kids paragraph; 129 chars)
+```
+For young space fans: A Journey of Chandrayaan 3 tells children how India's lander reached the Moon's south pole region in 2023.
+```
+Fact basis: Chandrayaan-3 landed near the lunar south pole on 23 Aug 2023 (ISRO). Every store result for this search is a game; this is the only book-shaped answer.
+
+### 2. Parents sentence for the full description (after the kids paragraph; 118 chars)
+```
+For parents: Mother's Complete Guide to Child Health, a practical eBook on everyday care, written for Indian families.
+```
+Check the book's own description in the app before pasting; adjust "everyday care" to match its contents.
+
+### 3. Play short-description variant S for the listing experiment (78/80; parents)
+```
+Stories for kids, a child-health guide for mums, and books by Indian authors
+```
+Queue after variants P/Q/R (14 days each).
+
+### 4. Play custom store listing keywords, "Curious kids" page (Play Console -> Grow -> Custom store listings)
+`chandrayaan 3 book for kids`, `isro story for children`, `space book for kids india`, `moon mission story kids`
+Headline with A Journey of Chandrayaan 3; point /chandrayaan-3-books-for-kids-india/ buttons there if the developer shares the listing URL.
