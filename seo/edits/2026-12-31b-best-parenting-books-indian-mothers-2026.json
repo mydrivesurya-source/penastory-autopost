@@ -1,0 +1,12 @@
+{
+ "type": "posts",
+ "slug": "best-parenting-books-indian-mothers-2026",
+ "replace": [
+  {
+   "old": "<a href=\"https://penastory.com\">Download the Pen A Story app free</a>",
+   "new": "<a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-parenting-books-indian-mothers-2026\">Download the Pen A Story app free</a>"
+  }
+ ],
+ "append": "<p><strong>Read it in the Pen A Story app:</strong> Start with <a href=\"https://penastory.com/product/mothers-complete-guide-to-child-health/\">Mother's Complete Guide to Child Health</a>. <a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dbest-parenting-books-indian-mothers-2026\">Get it on Google Play</a> · <a href=\"https://apps.apple.com/in/app/pen-a-story/id6747184071\">Download on the App Store</a>. The app is free to download; books are bought inside the app.</p>",
+ "reason": "Conversion sweep 31 Dec: page had no store link; its \"Download the Pen A Story app free\" CTA pointed at the home page, now the tracked Play link (campaign=slug). Appended one short app CTA (1-2 verified app books, Play + iOS). No author text changed."
+}

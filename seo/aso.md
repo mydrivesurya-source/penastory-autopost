@@ -1103,3 +1103,31 @@ Queue after variants P/Q/R (14 days each).
 ### 4. Play custom store listing keywords, "Curious kids" page (Play Console -> Grow -> Custom store listings)
 `chandrayaan 3 book for kids`, `isro story for children`, `space book for kids india`, `moon mission story kids`
 Headline with A Journey of Chandrayaan 3; point /chandrayaan-3-books-for-kids-india/ buttons there if the developer shares the listing URL.
+
+## 31 Dec 2026 (B afternoon)
+
+### What searchers see (web search of play.google.com / apps.apple.com today, tied to the romance, thriller and self-help pages fixed today)
+- **"Indian romance novels app":** Pratilipi (Play + App Store), Love Story - Romantic Fictions, Love Story Hindi, Romance Novels - Full Book, GoodNovel/NovelCat "Love Story Books Romance", MeetStory, Inkitt Galatea. Serialised web-fiction and translated chapter-by-chapter apps; only Pratilipi is Indian, and it is user-generated.
+- **"thriller mystery novels app offline India":** Risha, Novelistan, MysticPages, Inkitt, StoryRead, "Read books offline: Detectives", zLibrary, English Novels & Books Offline, Detective eBooks & Audiobooks. Public-domain or pay-per-chapter; none sells complete edited novels by named Indian authors.
+- Not repeated: 30 Dec space/parents sentences + variant S, 29 Dec activity-books sentence + variant R.
+
+### 1. Complete-books sentence for the Play full description and App Store description (paste after the opening paragraph; 146 chars)
+```
+Every book is complete and edited: no chapters locked behind coins, no waiting for the next episode. Buy a book once and read it to the last page.
+```
+This is the gap against Pratilipi, GoodNovel, MeetStory and Inkitt (coin/episode models). Confirm with the team that no Pen A Story title is serialised before pasting.
+
+### 2. Genre line for the full description (126 chars)
+```
+Romance: Four Hearts, One Story and Secret Folder. Mystery: Perfume and Winternight. Self-help: Limitless, Love Life and Work.
+```
+
+### 3. Play short-description variant T for the listing experiment (77/80; adult fiction readers)
+```
+Complete Indian novels: romance, mystery and self-help. No coins, no episodes
+```
+Queue after variants P/Q/R/S (14 days each); compare installs from adult-fiction traffic.
+
+### 4. Play custom store listing keywords, "Indian novels" page (Play Console -> Grow -> Custom store listings)
+`indian romance novels`, `mystery novels india`, `complete novels no coins`, `indian authors ebooks`, `self help ebooks india`
+Point /best-romance-ebooks-india-2025/, /best-thriller-books-india-2025/ and /best-self-help-books-india-2025/ buttons there if the developer shares the listing URL.
