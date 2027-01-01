@@ -1,0 +1,6 @@
+{
+ "type": "posts",
+ "slug": "self-publish-ebook-india-guide",
+ "append": "<p><strong>See what Pen A Story authors publish:</strong> read <a href=\"https://penastory.com/product/four-hearts-one-story/\">Four Hearts, One Story</a> by Vishal Varshney or <a href=\"https://penastory.com/product/2min-stories/\">2 Minute Stories</a> in the app. <a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dself-publish-ebook-india-guide\">Get it on Google Play</a> · <a href=\"https://apps.apple.com/in/app/pen-a-story/id6747184071\">Download on the App Store</a>. The app is free to download; books are bought inside the app.</p>",
+ "reason": "Conversion sweep 1 Jan: page had no store link (paperback/product links only). Appended one short app CTA (tracked Play campaign=slug + iOS). No author text changed."
+}

@@ -1131,3 +1131,31 @@ Queue after variants P/Q/R/S (14 days each); compare installs from adult-fiction
 ### 4. Play custom store listing keywords, "Indian novels" page (Play Console -> Grow -> Custom store listings)
 `indian romance novels`, `mystery novels india`, `complete novels no coins`, `indian authors ebooks`, `self help ebooks india`
 Point /best-romance-ebooks-india-2025/, /best-thriller-books-india-2025/ and /best-self-help-books-india-2025/ buttons there if the developer shares the listing URL.
+
+## 1 Jan 2027 (B afternoon)
+
+### What searchers see (web search of play.google.com / apps.apple.com today, tied to today's senior-citizens post and the Indian Cyclist CTAs)
+- **"large font ebook reader app for seniors":** ReadEra, PocketBook, Moon+ Reader, Episteme (file readers for your own EPUB/PDF), Big Font (system font enlarger), Big Reader, Voice Aloud Reader, Bookshare Reader. None sells Indian books; all assume the reader brings files.
+- **"true story cycling / sports story ebook India":** Google Play Books single titles only (Per J Andersson's India-to-Europe cycling story, Olympics - The India Story, Matt Christopher sports stories). No reading app positions itself on Indian true-journey stories.
+- Not repeated: 31 Dec complete-books sentence + variant T, 30 Dec space/parents sentences + variant S.
+
+### 1. Family / older-readers sentence for the Play full description and App Store description (paste after the genre lines; 139 chars)
+```
+Set it up once for your parents: phone font size and bold text carry into simple reading, and books stay in the library after you buy them.
+```
+Before pasting, confirm with the developer that the reader follows the phone's font-size setting (or has its own text-size control). If it has its own control, say "adjust text size inside the reader" instead.
+
+### 2. True-journey line for the full description (119 chars)
+```
+True journeys by Indian writers: The Indian Cyclist follows one rider's road out of India, chapter by chapter, on two wheels.
+```
+
+### 3. Play short-description variant U for the listing experiment (76/80; older readers and gift-givers)
+```
+Indian books in easy-to-read text. Set up once, read every day. Free app
+```
+Queue after variants P-T (14 days each); compare installs from the senior-citizens post (campaign=reading-app-for-senior-citizens).
+
+### 4. Play custom store listing keywords, "Readers 60+" page (Play Console -> Grow -> Custom store listings)
+`reading app for senior citizens`, `large text books app`, `books for parents app`, `indian books easy reading`, `ramayana ebook app`
+Point /reading-app-for-senior-citizens/ buttons there if the developer shares the listing URL.
