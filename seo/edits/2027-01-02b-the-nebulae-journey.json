@@ -1,0 +1,11 @@
+{
+ "type": "posts",
+ "slug": "the-nebulae-journey",
+ "replace": [
+  {
+   "old": "<strong>Download Pen A Story free on Android and iOS</strong>",
+   "new": "<strong>Download Pen A Story free on <a href=\"https://play.google.com/store/apps/details?id=com.penastory.app.pen_a_story&referrer=utm_source%3Dblog%26utm_medium%3Dorganic%26utm_campaign%3Dthe-nebulae-journey\">Android</a> and <a href=\"https://apps.apple.com/in/app/pen-a-story/id6747184071\">iOS</a></strong>"
+  }
+ ],
+ "reason": "Conversion sweep 2 Jan: the story's closing 'Download Pen A Story free on Android and iOS' line had no links. Linked the words Android (tracked Play, campaign=slug) and iOS (App Store). Wording unchanged."
+}

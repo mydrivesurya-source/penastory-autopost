@@ -1159,3 +1159,31 @@ Queue after variants P-T (14 days each); compare installs from the senior-citize
 ### 4. Play custom store listing keywords, "Readers 60+" page (Play Console -> Grow -> Custom store listings)
 `reading app for senior citizens`, `large text books app`, `books for parents app`, `indian books easy reading`, `ramayana ebook app`
 Point /reading-app-for-senior-citizens/ buttons there if the developer shares the listing URL.
+
+## 2 Jan 2027 (B afternoon)
+
+### What searchers see (web search of apps.apple.com today, tied to today's Vivekananda stories post and the short-story CTAs)
+- **"moral stories for kids app India":** Story Duniya fills the results (many country listings of the same app). Nothing else with an Indian-values angle surfaces.
+- **"bedtime short stories app kids English Indian":** Kiddo, Kids Storybooks/Fairy Tales, Chukkani Bedtime Stories, "Kids Bedtime Stories - Indian" (audio tales), Folk Log, LALA Stories, Storytime, and several "AI bedtime story generator" apps. Most are audio or AI-generated; few are written books by named Indian authors.
+- Not repeated: 1 Jan family sentence + variant U, 31 Dec complete-books sentence + variant T, 30 Dec space/parents sentences + variant S.
+
+### 1. Written-by-people sentence for the Play full description and App Store description (paste after the genre lines; 128 chars)
+```
+Stories written by Indian authors, not generated: short reads for bedtime, epics like the Ramayana, and true journeys for adults.
+```
+This sets the app apart from the AI story generators now crowding "bedtime stories" results. Confirm every title named is live in the app before pasting.
+
+### 2. Bedtime line for the full description (109 chars)
+```
+Two-minute stories for the last light of the day: 2 Minute Stories fits one tale into a child's bedtime routine.
+```
+
+### 3. Play short-description variant V for the listing experiment (71/80; parents at bedtime)
+```
+Short Indian stories by real authors. Bedtime, epics, true tales. Free app
+```
+Queue after variants P-U (14 days each); compare installs from the short-story pages (campaigns a-joyous-mountain-walk, the-nebulae-journey, the-northern-mistery) and swami-vivekananda-stories-for-kids.
+
+### 4. Play custom store listing keywords, "Kids stories" page (Play Console -> Grow -> Custom store listings)
+`moral stories for kids`, `indian bedtime stories`, `short stories for kids english`, `ramayana for kids`, `true stories for kids india`
+Point /swami-vivekananda-stories-for-kids/, /courage-stories-for-kids/ and /hard-work-stories-for-kids/ buttons there if the developer shares the listing URL.
